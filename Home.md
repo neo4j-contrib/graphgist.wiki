@@ -10,8 +10,10 @@ Below are some interesting gists. Feel free to add yours!
 ## Different graph problem designs
 * [RoleBasedAccess Control with reconciliation](http://gist.neo4j.org/?5894702)
 * [Money laundering and fraud detection](http://gist.neo4j.org/?5878518)
+* [OSCON - Conference Data Model](http://gist.neo4j.org/?dropbox-14493611/oscon-conference.adoc)
 
 ## Tutorials
+* [Cypher Introduction](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
 * [Upgrading Neoj4 1.0 to 2.0](http://gist.neo4j.org/?5883990)
 
 
