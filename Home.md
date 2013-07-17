@@ -1,1 +1,19 @@
 Welcome to the graphgist wiki!
+
+Below are some interesting gists. Feel free to add yours!
+
+## Examples
+* [A simple GraphGist](http://gist.neo4j.org/?5956239)
+* [GraphGist syntax examples](http://gist.neo4j.org/?5956246)
+* [GraphDatabases Book Neo4j 2.0 Live examples](http://gist.neo4j.org/?6018932)
+
+## Different graph problem designs
+* [RoleBasedAccess Control with reconciliation](http://gist.neo4j.org/?5894702)
+* [Money laundering and fraud detection](http://gist.neo4j.org/?5878518)
+
+## Tutorials
+* [Upgrading Neoj4 1.0 to 2.0](http://gist.neo4j.org/?5883990)
+
+
+## Fun graph gists
+* [The graph of all personal Neo4j Community T-Shirts](http://gist.neo4j.org/?6009066)
