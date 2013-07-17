@@ -11,6 +11,7 @@ Below are some interesting gists. Feel free to add yours!
 * [RoleBasedAccess Control with reconciliation](http://gist.neo4j.org/?5894702)
 * [Money laundering and fraud detection](http://gist.neo4j.org/?5878518)
 * [OSCON - Conference Data Model](http://gist.neo4j.org/?dropbox-14493611/oscon-conference.adoc)
+* [Business Rules/ Recommendation](http://gist.neo4j.org/?5959096)
 
 ## Tutorials
 * [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
