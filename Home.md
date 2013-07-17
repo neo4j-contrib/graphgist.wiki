@@ -17,3 +17,4 @@ Below are some interesting gists. Feel free to add yours!
 
 ## Fun graph gists
 * [The graph of all personal Neo4j Community T-Shirts](http://gist.neo4j.org/?6009066)
+* [The StarWars universe](http://gist.neo4j.org/?6019125)
