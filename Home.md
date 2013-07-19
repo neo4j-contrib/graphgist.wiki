@@ -13,7 +13,7 @@ Below are some interesting gists. Feel free to add yours!
 * [OSCON - Conference Data Model](http://gist.neo4j.org/?dropbox-14493611/oscon-conference.adoc)
 * [Business Rules/ Recommendation](http://gist.neo4j.org/?5959096)
 * [An insurance example](http://gist.neo4j.org/?6028026)
-* [The Pinterest Follower Graph](http://gist.neo4j.org/?6037834)
+* [The Pinterest Follower Model](http://gist.neo4j.org/?6037834)
 
 ## Tutorials
 * [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
