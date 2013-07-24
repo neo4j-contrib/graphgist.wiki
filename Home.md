@@ -18,6 +18,7 @@ Below are some interesting gists. Feel free to add yours!
 ## Tutorials
 * [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
 * [Upgrading Neoj4 1.0 to 2.0](http://gist.neo4j.org/?5883990)
+* [Incrementing property values while traversing](http://gist.neo4j.org/?6052414)
 
 
 ## Fun graph gists
