@@ -5,7 +5,7 @@ Below are some interesting gists. Feel free to add yours!
 ## Examples
 * [A simple GraphGist](http://gist.neo4j.org/?5956239)
 * [GraphGist syntax examples](http://gist.neo4j.org/?5956246)
-* [GraphDatabases Book Neo4j 2.0 Live examples](http://gist.neo4j.org/?6018932)
+* [GraphDatabases Book Neo4j 2.0 Live examples](http://gist.neo4j.org/?6078256)
 
 ## Different graph problem designs
 * [RoleBasedAccess Control with reconciliation](http://gist.neo4j.org/?5894702)
