@@ -26,3 +26,12 @@ Below are some interesting gists. Feel free to add yours!
 * [The StarWars universe](http://gist.neo4j.org/?6019125)
 * [The Game of Thrones world of Westeros](http://gist.neo4j.org/?6029850)
 * [A small graph of Belgian Beer](http://gist.neo4j.org/?6029939)
+
+## Philosopher graph gists
+* [One Node Kant](http://gist.neo4j.org/?6098943)
+* [One Label Philosopher](http://gist.neo4j.org/?6098929)
+* [Plato Influences Aristotle](http://gist.neo4j.org/?6104546)
+* [Influence within a School](http://gist.neo4j.org/?6098912)
+* [Influence within a SchoolType](http://gist.neo4j.org/?6098897)
+* [Influence within a SchoolTypeClass](http://gist.neo4j.org/?6098905)
+* [Eras and Schools](http://gist.neo4j.org/?6098951)
