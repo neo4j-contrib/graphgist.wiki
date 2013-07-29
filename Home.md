@@ -28,6 +28,7 @@ Below are some interesting gists. Feel free to add yours!
 * [A small graph of Belgian Beer](http://gist.neo4j.org/?6029939)
 
 ## Philosopher graph gists
+Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-philosophy/ 
 * [One Node Kant](http://gist.neo4j.org/?6098943)
 * [One Label Philosopher](http://gist.neo4j.org/?6098929)
 * [Plato Influences Aristotle](http://gist.neo4j.org/?6104546)
