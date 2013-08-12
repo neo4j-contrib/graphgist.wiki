@@ -1,4 +1,4 @@
-Work by @sfrechette
+Work by @sfrechette http://github.com/sfrechette
 
 Download link for database: http://example-data.neo4j.org.s3.amazonaws.com/files/asterix.zip
 
