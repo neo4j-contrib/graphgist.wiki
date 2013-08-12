@@ -5,10 +5,11 @@ Download link for database: http://example-data.neo4j.org.s3.amazonaws.com/files
 http://stephanefrechette.com/blog/wp-content/uploads/2013/08/partoutatis_01.png
 
 Relationship types:
-`COMPAGNON_AVENTURE` → Remarkable fellow
-`APPARAIT_DANS` → Album they appear in
-`NATIONALITE` → Nationality
-`PERSONNAGE_TYPE` → Character type
+
+* `COMPAGNON_AVENTURE` → Remarkable fellow
+* `APPARAIT_DANS` → Album they appear in
+* `NATIONALITE` → Nationality
+* `PERSONNAGE_TYPE` → Character type
 
 Source: http://www.asterix.com/asterix-de-a-a-z/les-personnages/
 
