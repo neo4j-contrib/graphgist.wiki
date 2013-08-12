@@ -28,6 +28,7 @@ Below are some interesting gists. Feel free to add yours!
 * [The StarWars universe](http://gist.neo4j.org/?6019125)
 * [The Game of Thrones world of Westeros](http://gist.neo4j.org/?6029850)
 * [A small graph of Belgian Beer](http://gist.neo4j.org/?6029939)
+* [The Astérix GraphGist](http://gist.neo4j.org/?6210590)
 
 ## Philosopher graph gists
 Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-philosophy/ 
