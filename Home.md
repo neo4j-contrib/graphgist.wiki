@@ -15,6 +15,8 @@ Below are some interesting gists. Feel free to add yours!
 * [An insurance example](http://gist.neo4j.org/?6028026)
 * [The Pinterest Follower Model](http://gist.neo4j.org/?6037834)
 * [Last.fm dataset exploration](http://gist.neo4j.org/?6097810)
+* [Network Management with Neo4j](http://gist.neo4j.org/?6221318)
+* [Musicbrainz import into Neo4j](http://gist.neo4j.org/?6172623)
 
 ## Tutorials
 * [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
