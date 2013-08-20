@@ -17,6 +17,7 @@ Below are some interesting gists. Feel free to add yours!
 * [Last.fm dataset exploration](http://gist.neo4j.org/?6097810)
 * [Network Management with Neo4j](http://gist.neo4j.org/?6221318)
 * [Musicbrainz import into Neo4j](http://gist.neo4j.org/?6172623)
+* [Shortest paths in orienteering](http://gist.neo4j.org/?6269879)
 
 ## Tutorials
 * [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
