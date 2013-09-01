@@ -7,7 +7,7 @@ Below are some interesting gists. Feel free to add yours!
 * [GraphGist syntax examples](http://gist.neo4j.org/?5956246)
 * [GraphDatabases Book Neo4j 2.0 Live examples](http://gist.neo4j.org/?6078256)
 
-## Different graph problem designs
+## Different graph problem designs [some from the Neo4j Manual](http://docs.neo4j.org/chunked/milestone/data-modeling-examples.html)
 * [RoleBasedAccess Control with reconciliation](http://gist.neo4j.org/?5894702)
 * [Money laundering and fraud detection](http://gist.neo4j.org/?5878518)
 * [OSCON - Conference Data Model](http://gist.neo4j.org/?dropbox-14493611/oscon-conference.adoc)
