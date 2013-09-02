@@ -1,5 +1,5 @@
-# The Graph Gist Competition (September 2013)
-***Outdo yourself - create the most impressive graph gist ever***
+## The Graph Gist Competition (September 2013)
+### Outdo yourself - create the most impressive graph gist ever***
 
 Join our [Graph Gist](http://gist.neo4j.org) competition this month.
 
@@ -7,9 +7,9 @@ We want to encourage *you* to model a domain that you know / like in a graph mod
 
 A Graph Gist is just a really simple Ascii-Doc file, and can be hosted simply in a [GitHub-Gist](http://gist.github.com). 
 
-To make this more interesting we want to sponsor 
+To make this more interesting we want to sponsor ... 
 
-## Some prizes:
+### Some prizes:
 
 1. Winner: $500
 2. Second: $300
@@ -17,7 +17,7 @@ To make this more interesting we want to sponsor
 4. Everyone who participates, gets a t-shirt and a free [Graph Connect](http://graphconnect.com) ticket or a free printed copy of the [graph databases book](http://graphdatabases.com).
 
 
-## How does it work?
+### How does it work?
 
 * Find a great domain (Music, Dating, Comics, Healthcare, Politics, Sciences, ...)
 * Whiteboard a good example graph model
@@ -26,7 +26,7 @@ To make this more interesting we want to sponsor
 * Write a good description and create a pretty model picture
 * Compose it all nicely in your asciidoc-graph-gist-file
 
-## How do you participate?
+### How do I participate?
 
 * Create a GitHub-Gist on http://gist.github.com
 * Add it to the Challenge Wiki Page
@@ -36,7 +36,7 @@ To make this more interesting we want to sponsor
 
 **Make sure that the content you create is shared under CC-SA.**
 
-## Where can you get more information?
+### Where I learn more about the Graph Gists ?
 
 * Check out the [GraphGist Wiki](https://github.com/neo4j-contrib/graphgist/wiki) for examples and hints and also see the [self describing Graph-Gist](http://gist.neo4j.org/?5956246)
 * We want to run a webinar on September xx to explain Graph Gists in detail ([slides](https://docs.google.com/a/neopersistence.com/presentation/d/1QrYDKrJ8WRmvAdVcgA79HUlfiOrGrByRTgNCDPOSq-c/edit#slide=id.p))
