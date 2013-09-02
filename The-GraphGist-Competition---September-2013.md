@@ -18,7 +18,7 @@ To make this more interesting we want to sponsor ...
 
 ### How does it work?
 
-* Find a great domain (Music, Dating, Comics, Healthcare, Politics, Sciences, ...).
+* Find a great domain (Music, Dating, Comics, Healthcare, Politics, Sciences, ...)
 * Whiteboard a good example graph model.
 * Determine interesting use-cases.
 * Create Cypher statements for setup and query-use-cases.
