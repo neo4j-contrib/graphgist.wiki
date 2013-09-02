@@ -1,5 +1,5 @@
 # The Graph Gist Competition (September 2013)
-## Outdo yourself - create the most impressive graph gist ever
+***Outdo yourself - create the most impressive graph gist ever***
 
 Join our [Graph Gist](http://gist.neo4j.org) competition this month.
 
