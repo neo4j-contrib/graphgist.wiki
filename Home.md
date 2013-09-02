@@ -1,4 +1,4 @@
-### Check out our [Graph Gist Competition](https://github.com/neo4j-contrib/graphgist/wiki/The-Graph-Gist-Competition-(September-2013))
+### Check out our [Graph Gist Competition](https://github.com/neo4j-contrib/graphgist/wiki/The-Graph-Gist-Competition---September-2013)
 
 Welcome to the graphgist wiki!
 
