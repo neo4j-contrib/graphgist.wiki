@@ -1,5 +1,4 @@
-## The Graph Gist Competition (September 2013)
-### Outdo yourself - create the most impressive graph gist ever***
+### Outdo yourself - create the most impressive graph gist ever
 
 Join our [Graph Gist](http://gist.neo4j.org) competition this month.
 
@@ -38,7 +37,8 @@ To make this more interesting we want to sponsor ...
 
 ### Where I learn more about the Graph Gists ?
 
-* Check out the [GraphGist Wiki](https://github.com/neo4j-contrib/graphgist/wiki) for examples and hints and also see the [self describing Graph-Gist](http://gist.neo4j.org/?5956246)
+* Check out the [GraphGist Wiki](https://github.com/neo4j-contrib/graphgist/wiki) for many examples and hints
+* Read the [self describing Graph-Gist](http://gist.neo4j.org/?5956246)
 * We want to run a webinar on September xx to explain Graph Gists in detail ([slides](https://docs.google.com/a/neopersistence.com/presentation/d/1QrYDKrJ8WRmvAdVcgA79HUlfiOrGrByRTgNCDPOSq-c/edit#slide=id.p))
 * We encourage local Meetup organizers to attend that webinar and work with us to run a Meetup event about GraphGists and the competition
  
