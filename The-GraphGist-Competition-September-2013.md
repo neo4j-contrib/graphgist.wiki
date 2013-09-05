@@ -13,7 +13,7 @@ To make this more interesting we want to sponsor ...
 1. Winner: $500
 2. Second: $300
 3. Third: $200
-4. Everyone who participates, gets a t-shirt and a free [Graph Connect](http://graphconnect.com) ticket or a free printed copy of the [graph databases book](http://graphdatabases.com).
+4. Everyone who participates, gets a t-shirt and a free [Graph Connect](http://graphconnect.com) ticket or a free printed copy of the [Graph Databases book](http://graphdatabases.com).
 
 
 ### How does it work?
