@@ -1,4 +1,4 @@
-### Outdo yourself - create the most impressive Graph Gist ever
+### Outdo yourself - create the most impressive GraphGist ever
 
 Join our [GraphGist](http://gist.neo4j.org) competition this month.
 
