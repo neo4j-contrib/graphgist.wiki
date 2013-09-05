@@ -28,7 +28,7 @@ To make this more interesting we want to sponsor ...
 ### How do I participate?
 
 * Create a GitHub Gist on http://gist.github.com
-* Add it to the Challenge Wiki Page.
+* Add it to the [Challenge](Challenge) Wiki Page.
 * Tweet, talk, blog about it.
 
 * We choose the 3 winners ($500,$300,$200) on September 30, 2013.
