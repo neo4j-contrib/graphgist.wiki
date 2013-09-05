@@ -1,5 +1,5 @@
 **Check out our [GraphGist Challenge](https://github.com/neo4j-contrib/graphgist/wiki/The-GraphGist-Competition-September-2013)**
-*Add your entries in the [Challenge collection](https://github.com/neo4j-contrib/graphgist/wiki/Challenge)*
+*Add your entries to the [Challenge submissions](https://github.com/neo4j-contrib/graphgist/wiki/Challenge)*
 
 Welcome to the graphgist wiki!
 
