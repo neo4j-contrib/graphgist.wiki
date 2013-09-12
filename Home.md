@@ -1,9 +1,10 @@
-**Check out our [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge)**
-*Add your entries to the [Challenge submissions](https://github.com/neo4j-contrib/graphgist/wiki/Challenge)*
-
 ### Welcome to the GraphGist wiki!
 
 Below are some interesting gists. Feel free to add yours!
+
+### [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) Submissions
+* [Sports League](http://gist.neo4j.org/?6486525) by @funpluscharity
+* [Healthcare Doctor Graph](http://gist.neo4j.org/?6306397) by @fredtrotter
 
 ## Examples
 * [A simple GraphGist](http://gist.neo4j.org/?5956239)
