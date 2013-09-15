@@ -5,6 +5,7 @@ Below are some interesting gists. Feel free to add yours!
 ### [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) Submissions
 * [Sports League](http://gist.neo4j.org/?6486525) by @funpluscharity
 * [Healthcare Doctor Graph](http://gist.neo4j.org/?6306397) by @fredtrotter
+* [Learning Graph](http://gist.neo4j.org/?github-jotomo%2Fneo4j-gist-challenge%2F%2Flearning-graph%2Flearning-graph.adoc) by [jotomo](https://github.com/jotomo)
 
 ## Examples
 * [A simple GraphGist](http://gist.neo4j.org/?5956239)
