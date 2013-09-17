@@ -1,5 +1,7 @@
 = The Publication Graph
 
+== The basic data
+
 [source,cypher]
 ----
 CREATE 
@@ -7,3 +9,7 @@ CREATE
   (Heise{name:'Heise'})
   (Heise) -[:published{year:2013}]->article1
 ----
+
+//graph
+
+//console
