@@ -26,6 +26,7 @@ Below are some interesting gists. Feel free to add yours!
 * [Musicbrainz import into Neo4j](http://gist.neo4j.org/?6172623)
 * [Shortest paths in orienteering](http://gist.neo4j.org/?6269879)
 * [Healthcare Doctor Graph](http://gist.neo4j.org/?6306397)
+* [Subcategories and multi-language product tagging](http://gist.neo4j.org/?5883990)
 
 ## Tutorials
 * [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
