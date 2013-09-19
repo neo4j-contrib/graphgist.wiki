@@ -8,6 +8,7 @@ Below are some interesting gists. Feel free to add yours!
 * [Learning Graph](http://gist.neo4j.org/?github-jotomo%2Fneo4j-gist-challenge%2F%2Flearning-graph%2Flearning-graph.adoc) by [jotomo](https://github.com/jotomo)
 * [IKEA furniture Graph](http://gist.neo4j.org/?6577945) by [rvanbruggen](http://blog.bruggen.com)
 * [Enterprise Content Management Graph](http://gist.neo4j.org/?6622202) by [PieterJanVanAeken] (@PieterJanVA)
+* [US Flights & Airports](http://gist.neo4j.org/?6619085) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
 
 ## Examples
 * [A simple GraphGist](http://gist.neo4j.org/?5956239)
