@@ -7,7 +7,7 @@ Below are some interesting gists. Feel free to add yours!
 * [Healthcare Doctor Graph](http://gist.neo4j.org/?6306397) by @fredtrotter
 * [Learning Graph](http://gist.neo4j.org/?github-jotomo%2Fneo4j-gist-challenge%2F%2Flearning-graph%2Flearning-graph.adoc) by [jotomo](https://github.com/jotomo)
 * [IKEA furniture Graph](http://gist.neo4j.org/?6577945) by [rvanbruggen](http://blog.bruggen.com)
-
+* [Enterprise Content Management Graph](http://http://gist.neo4j.org/?6622202) by [PieterJanVanAeken] (@PieterJanVA)
 ## Examples
 * [A simple GraphGist](http://gist.neo4j.org/?5956239)
 * [GraphGist syntax examples](http://gist.neo4j.org/?5956246)
