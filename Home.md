@@ -9,6 +9,7 @@ Below are some interesting gists. Feel free to add yours!
 * [IKEA furniture Graph](http://gist.neo4j.org/?6577945) by [rvanbruggen](http://blog.bruggen.com)
 * [Enterprise Content Management Graph](http://gist.neo4j.org/?6622202) by [PieterJanVanAeken] (@PieterJanVA)
 * [US Flights & Airports](http://gist.neo4j.org/?6619085) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
+* [Chess Games and Positions](http://gist.neo4j.org/?6506717) by [@wefreema](https://twitter.com/wefreema)
 
 ## Examples
 * [A simple GraphGist](http://gist.neo4j.org/?5956239)
