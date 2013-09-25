@@ -11,6 +11,7 @@ Below are some interesting gists. Feel free to add yours!
 * [Enterprise Content Management Graph](http://gist.neo4j.org/?6622202) by [@PieterJanVanAeken] (https://twitter.com/PieterJanVA)
 * [US Flights & Airports](http://gist.neo4j.org/?6619085) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
 * [Chess Games and Positions](http://gist.neo4j.org/?6506717) by [@wefreema](https://twitter.com/wefreema)
+* [Why JIRA should use Neo4J](http://gist.neo4j.org/?6698581) by [@PieterJanVanAeken] (https://twitter.com/PieterJanVA)
 
 ## Examples
 * [A simple GraphGist](http://gist.neo4j.org/?5956239)
