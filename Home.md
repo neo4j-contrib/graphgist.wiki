@@ -16,6 +16,7 @@ Below are some interesting gists. Feel free to add yours!
 * [A simple GraphGist](http://gist.neo4j.org/?5956239)
 * [GraphGist syntax examples](http://gist.neo4j.org/?5956246)
 * [GraphDatabases Book Neo4j 2.0 Live examples](http://gist.neo4j.org/?6078256)
+* [LaTeX math formulas in GraphGists](https://gist.github.com/peterneubauer/6725918)
 
 ## Different graph problem designs 
 * *[some from the Neo4j Manual](http://docs.neo4j.org/chunked/milestone/data-modeling-examples.html)*
