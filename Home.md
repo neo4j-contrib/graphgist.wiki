@@ -11,6 +11,7 @@ Below are some interesting gists. Feel free to add yours!
 * [US Flights & Airports](http://gist.neo4j.org/?6619085) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
 * [Chess Games and Positions](http://gist.neo4j.org/?6506717) by [@wefreema](https://twitter.com/wefreema)
 * [Why JIRA should use Neo4J](http://gist.neo4j.org/?6698581) by [@PieterJanVA] (https://twitter.com/PieterJanVA)
+* [Mystery Science Theater 3000 Actors and Characters](http://gist.neo4j.org/?6543242) by @virtualswede(https://twitter.com/virtualswede) 
 
 ## Examples
 * [A simple GraphGist](http://gist.neo4j.org/?5956239)
