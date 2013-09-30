@@ -15,7 +15,7 @@ Below are some interesting gists. Feel free to add yours!
 * [Breaking Bad characters are interested in some products, let's see which are](http://gist.neo4j.org/?6532686) by [@fforbeck](https://twitter.com/fforbeck)
 * [Ditching Grandma - Graphy Accounting](http://gist.neo4j.org/?6756709) by [@ShaunDaley1](https://twitter.com/ShaunDaley1) 
 * [MotoGp Graph Gist](http://gist.neo4j.org/?6522437) by [@ricshouse](https://twitter.com/ricshouse)
-
+* [European Royalty] (http://gist.neo4j.org/?6768268) by [@frant_hartm](https://twitter.com/frant_hartm)
 
 ## Examples
 * [A very simple GraphGist](http://gist.neo4j.org/?5956239)
