@@ -16,6 +16,7 @@ Below are some interesting gists. Feel free to add yours!
 * [Ditching Grandma - Graphy Accounting](http://gist.neo4j.org/?6756709) by [@ShaunDaley1](https://twitter.com/ShaunDaley1) 
 * [MotoGp Graph Gist](http://gist.neo4j.org/?6522437) by [@ricshouse](https://twitter.com/ricshouse)
 * [European Royalty] (http://gist.neo4j.org/?6768268) by [@frant_hartm](https://twitter.com/frant_hartm)
+* [Product Catalog](http://gist.neo4j.org/?6771219) by [@funpluscharity](https://github.com/funpluscharity)
 
 ## Examples
 * [A very simple GraphGist](http://gist.neo4j.org/?5956239)
