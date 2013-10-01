@@ -3,7 +3,9 @@
 ### What is a GraphGist?
 Neo4j GraphGists are a way to share documents including Cypher queries. The queries can be executed in an online console. GraphGists can be used to share examples or ideas or outline a question you have.
 
-For further explanation, including an introductory video make your way over to [gist.neo4j.org](http://gist.neo4j.org/)
+### Getting started
+
+For instructions on how to create your first graph gist, including an introductory video, make your way over to [gist.neo4j.org](http://gist.neo4j.org/)
 
 Once you've created your own graph gist feel free to add it to the list below.
 
