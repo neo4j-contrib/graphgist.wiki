@@ -5,7 +5,7 @@ Neo4j GraphGists are a way to share documents including Cypher queries. The quer
 
 For further explanation, including an introductory video make your way over to [gist.neo4j.org](http://gist.neo4j.org/)
 
-Below are some interesting gists. Feel free to add yours!
+Once you've created your own graph gist feel free to add it to the list below.
 
 ### GraphGist Challenge Submissions
 
