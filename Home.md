@@ -7,9 +7,9 @@ For further explanation, including an introductory video make your way over to [
 
 Below are some interesting gists. Feel free to add yours!
 
-### [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) Submissions
+### GraphGist Challenge Submissions
 
-The GraphGist Challenge was run during September 2013 and had the following submissions:
+The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was run during September 2013 and had the following submissions:
 
 * [Holiday Resorts](http://gist.neo4j.org/?6661944) by [Raju Rama Krishna](http://javatroops.blogspot.in/2013/03/neo4j-graph-case-study-facebook-trip.html)
 * [Sports League](http://gist.neo4j.org/?6486525) by [@funpluscharity](https://github.com/funpluscharity)
