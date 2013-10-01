@@ -18,6 +18,7 @@ Below are some interesting gists. Feel free to add yours!
 * [European Royalty] (http://gist.neo4j.org/?6768268) by [@frant_hartm](https://twitter.com/frant_hartm)
 * [Product Catalog](http://gist.neo4j.org/?6771219) by [@funpluscharity](https://github.com/funpluscharity)
 * [A Simple Meta-Data Model](http://gist.neo4j.org/?6773709) by [@perival](https://twitter.com/perival)
+* [Architectural Traditions](http://gist.neo4j.org/?6774609) by [@tagara](https://gist.github.com/lmohanty)
 
 ## Examples
 * [A very simple GraphGist](http://gist.neo4j.org/?5956239)
