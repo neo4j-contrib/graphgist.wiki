@@ -12,7 +12,7 @@ For instructions on how to create your first graph gist, including an introducto
 The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was run during September 2013 and had the following submissions:
 
 * [Holiday Resorts](http://gist.neo4j.org/?6661944) by [Raju Rama Krishna](http://javatroops.blogspot.in/2013/03/neo4j-graph-case-study-facebook-trip.html)
-* [Sports League](http://gist.neo4j.org/?6486525) by [@funpluscharity](https://twitter.com/yaravind)
+* [Sports League](http://gist.neo4j.org/?6486525) by [@yaravind](https://twitter.com/yaravind)
 * [Learning Graph](http://gist.neo4j.org/?github-jotomo%2Fneo4j-gist-challenge%2F%2Flearning-graph%2Flearning-graph.adoc) by [jotomo](https://github.com/jotomo)
 * [IKEA furniture Graph](http://gist.neo4j.org/?6577945) by [@rvanbruggen](http://blog.bruggen.com)
 * [Enterprise Content Management Graph](http://gist.neo4j.org/?6622202) by [@PieterJanVA] (https://twitter.com/PieterJanVA)
@@ -24,7 +24,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * [Ditching Grandma - Graphy Accounting](http://gist.neo4j.org/?6756709) by [@ShaunDaley1](https://twitter.com/ShaunDaley1) 
 * [MotoGp Graph Gist](http://gist.neo4j.org/?6522437) by [@ricshouse](https://twitter.com/ricshouse)
 * [European Royalty] (http://gist.neo4j.org/?6768268) by [@frant_hartm](https://twitter.com/frant_hartm)
-* [Product Catalog](http://gist.neo4j.org/?6771219) by [@funpluscharity](https://twitter.com/yaravind)
+* [Product Catalog](http://gist.neo4j.org/?6771219) by [@yaravind](https://twitter.com/yaravind)
 * [A Simple Meta-Data Model](http://gist.neo4j.org/?6773709) by [@perival](https://twitter.com/perival)
 
 ## Examples
