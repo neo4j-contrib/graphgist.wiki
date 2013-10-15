@@ -50,6 +50,9 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * [Subcategories and multi-language product tagging](http://gist.neo4j.org/?6608600)
 * [A simple node versioning scheme](http://gist.neo4j.org/?6628418)
 
+## Recommendations
+* [Recommendation and Time Scales](http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc)
+
 ## Tutorials
 * [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
 * [Upgrading Neoj4 1.9 to 2.0](http://gist.neo4j.org/?5883990)
