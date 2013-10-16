@@ -45,11 +45,13 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * [Network Management with Neo4j](http://gist.neo4j.org/?6221318)
 * [Musicbrainz import into Neo4j](http://gist.neo4j.org/?6172623)
 * [Shortest paths in orienteering](http://gist.neo4j.org/?6269879)
+* [A simple node versioning scheme](http://gist.neo4j.org/?6628418)
+
+### Healthcare
 * [Healthcare Doctor Graph](http://gist.neo4j.org/?6306397)
 * [Metabolic Pathways in bioinformatics](http://gist.neo4j.org/?24d0c8032389c7e52f9f)
 * [Sickness causalities](http://gist.neo4j.org/?7010105)
 * [Subcategories and multi-language product tagging](http://gist.neo4j.org/?6608600)
-* [A simple node versioning scheme](http://gist.neo4j.org/?6628418)
 
 ## Recommendations
 * [Recommendation and Time Scales](http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc)
