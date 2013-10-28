@@ -70,6 +70,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * [The Game of Thrones world of Westeros](http://gist.neo4j.org/?6029850)
 * [A small graph of Belgian Beer](http://gist.neo4j.org/?6029939)
 * [The Astérix GraphGist](http://gist.neo4j.org/?6210590)
+* [Pokémon X & Y](http://gist.neo4j.org/?7201286)
 
 ## Philosopher graph gists
 Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-philosophy/ 
