@@ -15,7 +15,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * [Sports League](http://gist.neo4j.org/?6486525) by [@yaravind](https://twitter.com/yaravind)
 * [Learning Graph](http://gist.neo4j.org/?github-jotomo%2Fneo4j-gist-challenge%2F%2Flearning-graph%2Flearning-graph.adoc) by [jotomo](https://github.com/jotomo)
 * [IKEA furniture Graph](http://gist.neo4j.org/?6577945) by [@rvanbruggen](http://blog.bruggen.com)
-* [Enterprise Content Management Graph](http://gist.neo4j.org/?6622202) by [@PieterJanVA] (https://twitter.com/PieterJanVA)
+* [Enterprise Content Management Graph](http://gist.neo4j.org/?7305021) by [@PieterJanVA] (https://twitter.com/PieterJanVA)
 * [US Flights & Airports](http://gist.neo4j.org/?6619085) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
 * [Chess Games and Positions](http://gist.neo4j.org/?6506717) by [@wefreema](https://twitter.com/wefreema)
 * [Why JIRA should use Neo4J](http://gist.neo4j.org/?7307795) by [@PieterJanVA] (https://twitter.com/PieterJanVA)
