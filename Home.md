@@ -32,6 +32,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * [How to create a GraphGist - syntax examples](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fmeta%2FHowTo.adoc)
 * [GraphDatabases Book Neo4j 2.0 Live examples](http://gist.neo4j.org/?6078256)
 * [LaTeX math formulas in GraphGists](http://gist.neo4j.org/?6725918)
+* [A gentle introduction to relational reasoning for customer-product discovery](http://gist.neo4j.org/?7010516)
 
 ## Different graph problem designs 
 * *[some from the Neo4j Manual](http://docs.neo4j.org/chunked/milestone/data-modeling-examples.html)*
