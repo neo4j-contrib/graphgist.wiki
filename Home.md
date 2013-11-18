@@ -36,6 +36,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 
 ## Different graph problem designs 
 * *[some from the Neo4j Manual](http://docs.neo4j.org/chunked/milestone/data-modeling-examples.html)*
+* [TV Show Graph](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FTVShowGraph.adoc)
 * [RoleBasedAccess Control with reconciliation](http://gist.neo4j.org/?5894702)
 * [Money laundering and fraud detection](http://gist.neo4j.org/?5878518)
 * [OSCON - Conference Data Model](http://gist.neo4j.org/?dropbox-14493611/oscon-conference.adoc)
@@ -58,7 +59,11 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * [Metabolic Pathways in bioinformatics](http://gist.neo4j.org/?24d0c8032389c7e52f9f)
 * [Sickness causalities](http://gist.neo4j.org/?7010105)
 
+### Social Networks
+* [Social Network Graph Example from Diaspora](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc)
+
 ## Recommendations
+* [Business Rules / Recommendation](http://gist.neo4j.org/?7311739)
 * [Recommendation and Time Scales](http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc)
 
 ## Tutorials
