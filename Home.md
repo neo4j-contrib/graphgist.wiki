@@ -27,7 +27,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * [Product Catalog](http://gist.neo4j.org/?6771219) by [@yaravind](https://twitter.com/yaravind)
 * [A Simple Meta-Data Model](http://gist.neo4j.org/?6773709) by [@perival](https://twitter.com/perival)
 
-## Examples
+## Examples - Howto
 * [A very simple GraphGist](http://gist.neo4j.org/?5956239)
 * [How to create a GraphGist - syntax examples](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fmeta%2FHowTo.adoc)
 * [GraphDatabases Book Neo4j 2.0 Live examples](http://gist.neo4j.org/?6078256)
@@ -61,6 +61,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 
 ### Social Networks
 * [Social Network Graph Example from Diaspora](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc)
+* [Community Graph](http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) Participants, Interests, Contributions, Events and Locations
 
 ## Recommendations
 * [Business Rules / Recommendation](http://gist.neo4j.org/?7311739)
