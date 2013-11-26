@@ -11,14 +11,14 @@ For instructions on how to create your first graph gist, including an introducto
 
 The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was run during September 2013 and had the following submissions:
 
-* [Holiday Resorts](http://gist.neo4j.org/?7667544) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6661944) by [Raju Rama Krishna](http://javatroops.blogspot.in/2013/03/neo4j-graph-case-study-facebook-trip.html) 
-* [Sports League](http://gist.neo4j.org/?6486525) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6486525) by [@yaravind](https://twitter.com/yaravind)
-* [Learning Graph](http://gist.neo4j.org/?github-jotomo%2Fneo4j-gist-challenge%2F%2Flearning-graph%2Flearning-graph.adoc) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-jotomo%2Fneo4j-gist-challenge%2F%2Flearning-graph%2Flearning-graph.adoc) by [jotomo](https://github.com/jotomo)
-* [IKEA furniture Graph](http://gist.neo4j.org/?6577945) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6577945) by [@rvanbruggen](http://blog.bruggen.com)
-* [Enterprise Content Management Graph](http://gist.neo4j.org/?7305021) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7305021) by [@PieterJanVA] (https://twitter.com/PieterJanVA)
-* [US Flights & Airports](http://gist.neo4j.org/?6619085) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6619085) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
-* [Chess Games and Positions](http://gist.neo4j.org/?6506717) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6506717) by [@wefreema](https://twitter.com/wefreema)
-* [Why JIRA should use Neo4J](http://gist.neo4j.org/?7307795) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7307795) by [@PieterJanVA] (https://twitter.com/PieterJanVA)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6661944) [Holiday Resorts](http://gist.neo4j.org/?7667544)  by [Raju Rama Krishna](http://javatroops.blogspot.in/2013/03/neo4j-graph-case-study-facebook-trip.html) 
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6486525) [Sports League](http://gist.neo4j.org/?6486525)  by [@yaravind](https://twitter.com/yaravind)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-jotomo%2Fneo4j-gist-challenge%2F%2Flearning-graph%2Flearning-graph.adoc) [Learning Graph](http://gist.neo4j.org/?github-jotomo%2Fneo4j-gist-challenge%2F%2Flearning-graph%2Flearning-graph.adoc)  by [jotomo](https://github.com/jotomo)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6577945) [IKEA furniture Graph](http://gist.neo4j.org/?6577945)  by [@rvanbruggen](http://blog.bruggen.com)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7305021) [Enterprise Content Management Graph](http://gist.neo4j.org/?7305021) by [@PieterJanVA] (https://twitter.com/PieterJanVA)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6619085) [US Flights & Airports](http://gist.neo4j.org/?6619085) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6506717) [Chess Games and Positions](http://gist.neo4j.org/?6506717) by [@wefreema](https://twitter.com/wefreema)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7307795) [Why JIRA should use Neo4J](http://gist.neo4j.org/?7307795) by [@PieterJanVA] (https://twitter.com/PieterJanVA)
 * [Mystery Science Theater 3000 Actors and Characters](http://gist.neo4j.org/?6543242) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6543242) by [@virtualswede](https://twitter.com/virtualswede) 
 * [Breaking Bad characters are interested in some products, let's see which are](http://gist.neo4j.org/?6532686) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6532686) by [@fforbeck](https://twitter.com/fforbeck)
 * [Ditching Grandma - Graphy Accounting](http://gist.neo4j.org/?6756709) ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6756709) by [@ShaunDaley1](https://twitter.com/ShaunDaley1) 
