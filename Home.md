@@ -11,7 +11,7 @@ For instructions on how to create your first graph gist, including an introducto
 
 The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was run during September 2013 and had the following submissions:
 
-* [Holiday Resorts](http://gist.neo4j.org/?6661944) by [Raju Rama Krishna](http://javatroops.blogspot.in/2013/03/neo4j-graph-case-study-facebook-trip.html) ![test](http://graphgist-status.herokuapp.com?url=http://javatroops.blogspot.in/2013/03/neo4j-graph-case-study-facebook-trip.html)
+* [Holiday Resorts](http://gist.neo4j.org/?6661944) by [Raju Rama Krishna](http://javatroops.blogspot.in/2013/03/neo4j-graph-case-study-facebook-trip.html) ![test](http://graphgist-status.herokuapp.com/test.png?url=http://javatroops.blogspot.in/2013/03/neo4j-graph-case-study-facebook-trip.html)
 * [Sports League](http://gist.neo4j.org/?6486525) by [@yaravind](https://twitter.com/yaravind)
 * [Learning Graph](http://gist.neo4j.org/?github-jotomo%2Fneo4j-gist-challenge%2F%2Flearning-graph%2Flearning-graph.adoc) by [jotomo](https://github.com/jotomo)
 * [IKEA furniture Graph](http://gist.neo4j.org/?6577945) by [@rvanbruggen](http://blog.bruggen.com)
