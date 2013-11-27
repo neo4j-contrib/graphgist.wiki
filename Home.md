@@ -46,7 +46,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7311779) [Last.fm dataset exploration](http://gist.neo4j.org/?7311779)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6221318) [Network Management with Neo4j](http://gist.neo4j.org/?6221318)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6172623) [Musicbrainz import into Neo4j](http://gist.neo4j.org/?6172623)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6269879) [Shortest paths in orienteering](http://gist.neo4j.org/?6269879)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7311886) [Shortest paths in orienteering](http://gist.neo4j.org/?7311886)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6628418) [A simple node versioning scheme](http://gist.neo4j.org/?6628418)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-kbastani/gists//meta/TimeScaleEventMetaModel.adoc) [Time Scale Event meta model](http://gist.neo4j.org/?github-kbastani/gists//meta/TimeScaleEventMetaModel.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6608600) [Subcategories and multi-language product tagging](http://gist.neo4j.org/?6608600)
