@@ -43,7 +43,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7311739) [Business Rules / Recommendation](http://gist.neo4j.org/?7311739)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6028026) [An insurance example](http://gist.neo4j.org/?6028026)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6037834) [The Pinterest Follower Model](http://gist.neo4j.org/?6037834)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6097810) [Last.fm dataset exploration](http://gist.neo4j.org/?6097810)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7311779) [Last.fm dataset exploration](http://gist.neo4j.org/?7311779)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6221318) [Network Management with Neo4j](http://gist.neo4j.org/?6221318)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6172623) [Musicbrainz import into Neo4j](http://gist.neo4j.org/?6172623)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6269879) [Shortest paths in orienteering](http://gist.neo4j.org/?6269879)
