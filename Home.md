@@ -35,60 +35,60 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7010516) [A gentle introduction to relational reasoning for customer-product discovery](http://gist.neo4j.org/?7010516)
 
 ## Different graph problem designs 
-* *[some from the Neo4j Manual](http://docs.neo4j.org/chunked/milestone/data-modeling-examples.html)*
-* [TV Show Graph](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FTVShowGraph.adoc)
-* [RoleBasedAccess Control with reconciliation](http://gist.neo4j.org/?5894702)
-* [Money laundering and fraud detection](http://gist.neo4j.org/?5878518)
-* [OSCON - Conference Data Model](http://gist.neo4j.org/?dropbox-14493611/oscon-conference.adoc)
-* [Business Rules / Recommendation](http://gist.neo4j.org/?7311739)
-* [An insurance example](http://gist.neo4j.org/?6028026)
-* [The Pinterest Follower Model](http://gist.neo4j.org/?6037834)
-* [Last.fm dataset exploration](http://gist.neo4j.org/?6097810)
-* [Network Management with Neo4j](http://gist.neo4j.org/?6221318)
-* [Musicbrainz import into Neo4j](http://gist.neo4j.org/?6172623)
-* [Shortest paths in orienteering](http://gist.neo4j.org/?6269879)
-* [A simple node versioning scheme](http://gist.neo4j.org/?6628418)
-* [Time Scale Event meta model](http://gist.neo4j.org/?github-kbastani/gists//meta/TimeScaleEventMetaModel.adoc)
-* [Subcategories and multi-language product tagging](http://gist.neo4j.org/?6608600)
-* [Spot Market Arbitrage](http://gist.neo4j.org/?7331087)
-* [The Publication Graph - Magazines, Issues, Content, Tags](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FThePublicationGraph.adoc)
-* [Markov Chains](http://gist.neo4j.org/?7486272)
+** [some from the Neo4j Manual](http://docs.neo4j.org/chunked/milestone/data-modeling-examples.html)*
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FTVShowGraph.adoc) [TV Show Graph](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FTVShowGraph.adoc)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?5894702) [RoleBasedAccess Control with reconciliation](http://gist.neo4j.org/?5894702)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?5878518) [Money laundering and fraud detection](http://gist.neo4j.org/?5878518)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-14493611/oscon-conference.adoc) [OSCON - Conference Data Model](http://gist.neo4j.org/?dropbox-14493611/oscon-conference.adoc)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7311739) [Business Rules / Recommendation](http://gist.neo4j.org/?7311739)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6028026) [An insurance example](http://gist.neo4j.org/?6028026)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6037834) [The Pinterest Follower Model](http://gist.neo4j.org/?6037834)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6097810) [Last.fm dataset exploration](http://gist.neo4j.org/?6097810)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6221318) [Network Management with Neo4j](http://gist.neo4j.org/?6221318)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6172623) [Musicbrainz import into Neo4j](http://gist.neo4j.org/?6172623)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6269879) [Shortest paths in orienteering](http://gist.neo4j.org/?6269879)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6628418) [A simple node versioning scheme](http://gist.neo4j.org/?6628418)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-kbastani/gists//meta/TimeScaleEventMetaModel.adoc) [Time Scale Event meta model](http://gist.neo4j.org/?github-kbastani/gists//meta/TimeScaleEventMetaModel.adoc)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6608600) [Subcategories and multi-language product tagging](http://gist.neo4j.org/?6608600)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7331087) [Spot Market Arbitrage](http://gist.neo4j.org/?7331087)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FThePublicationGraph.adoc) [The Publication Graph - Magazines, Issues, Content, Tags](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FThePublicationGraph.adoc)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7486272) [Markov Chains](http://gist.neo4j.org/?7486272)
 
 ### Healthcare
-* [Healthcare Doctor Graph](http://gist.neo4j.org/?6306397)
-* [Metabolic Pathways in bioinformatics](http://gist.neo4j.org/?24d0c8032389c7e52f9f)
-* [Sickness causalities](http://gist.neo4j.org/?7010105)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6306397) [Healthcare Doctor Graph](http://gist.neo4j.org/?6306397)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?24d0c8032389c7e52f9f) [Metabolic Pathways in bioinformatics](http://gist.neo4j.org/?24d0c8032389c7e52f9f)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7010105) [Sickness causalities](http://gist.neo4j.org/?7010105)
 
 ### Social Networks
-* [Social Network Graph Example from Diaspora](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc)
-* [Community Graph](http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) Participants, Interests, Contributions, Events and Locations
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc) [Social Network Graph Example from Diaspora](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) [Community Graph](http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) Participants, Interests, Contributions, Events and Locations
 
 ## Recommendations
-* [Business Rules / Recommendation](http://gist.neo4j.org/?7311739)
-* [Recommendation and Time Scales](http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7311739) [Business Rules / Recommendation](http://gist.neo4j.org/?7311739)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc) [Recommendation and Time Scales](http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc)
 
 ## Tutorials
-* [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
-* [Upgrading Neoj4 1.9 to 2.0](http://gist.neo4j.org/?5883990)
-* [Incrementing property values while traversing](http://gist.neo4j.org/?6052414)
-* [Tree indexing structures with Neo4j 2.0 and labels](http://gist.neo4j.org/?6113785)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc) [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?5883990) [Upgrading Neoj4 1.9 to 2.0](http://gist.neo4j.org/?5883990)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6052414) [Incrementing property values while traversing](http://gist.neo4j.org/?6052414)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6113785) [Tree indexing structures with Neo4j 2.0 and labels](http://gist.neo4j.org/?6113785)
 
 
 ## Fun graph gists
-* [The graph of all personal Neo4j Community T-Shirts](http://gist.neo4j.org/?6009066)
-* [The StarWars universe](http://gist.neo4j.org/?6019125)
-* [The Game of Thrones world of Westeros](http://gist.neo4j.org/?6029850)
-* [A small graph of Belgian Beer](http://gist.neo4j.org/?6029939)
-* [The Astérix GraphGist](http://gist.neo4j.org/?6210590)
-* [Pokémon X & Y](http://gist.neo4j.org/?7201286)
-* [The Harry Potter world](http://gist.neo4j.org/?7598989)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6009066) [The graph of all personal Neo4j Community T-Shirts](http://gist.neo4j.org/?6009066)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6019125) [The StarWars universe](http://gist.neo4j.org/?6019125)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6029850) [The Game of Thrones world of Westeros](http://gist.neo4j.org/?6029850)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6029939) [A small graph of Belgian Beer](http://gist.neo4j.org/?6029939)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6210590) [The Astérix GraphGist](http://gist.neo4j.org/?6210590)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7201286) [Pokémon X & Y](http://gist.neo4j.org/?7201286)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7598989) [The Harry Potter world](http://gist.neo4j.org/?7598989)
 
 ## Philosopher graph gists
 Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-philosophy/ 
-* [One Node Kant](http://gist.neo4j.org/?6363731)
-* [One Label Philosopher](http://gist.neo4j.org/?6098929)
-* [Plato Influences Aristotle](http://gist.neo4j.org/?6104546)
-* [Influence within a School](http://gist.neo4j.org/?6098912)
-* [Influence within a SchoolType](http://gist.neo4j.org/?6098897)
-* [Influence within a SchoolTypeClass](http://gist.neo4j.org/?6098905)
-* [Eras and Schools](http://gist.neo4j.org/?6098951)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6363731) [One Node Kant](http://gist.neo4j.org/?6363731)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098929) [One Label Philosopher](http://gist.neo4j.org/?6098929)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6104546) [Plato Influences Aristotle](http://gist.neo4j.org/?6104546)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098912) [Influence within a School](http://gist.neo4j.org/?6098912)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098897) [Influence within a SchoolType](http://gist.neo4j.org/?6098897)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098905) [Influence within a SchoolTypeClass](http://gist.neo4j.org/?6098905)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098951) [Eras and Schools](http://gist.neo4j.org/?6098951)
