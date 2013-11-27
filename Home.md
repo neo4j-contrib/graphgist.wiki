@@ -19,7 +19,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6619085) [US Flights & Airports](http://gist.neo4j.org/?6619085) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6506717) [Chess Games and Positions](http://gist.neo4j.org/?6506717) by [@wefreema](https://twitter.com/wefreema)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7307795) [Why JIRA should use Neo4J](http://gist.neo4j.org/?7307795) by [@PieterJanVA] (https://twitter.com/PieterJanVA)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6543242) [Mystery Science Theater 3000 Actors and Characters](http://gist.neo4j.org/?6543242)by [@virtualswede](https://twitter.com/virtualswede) 
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7674543) [Mystery Science Theater 3000 Actors and Characters](http://gist.neo4j.org/?7674543)by [@virtualswede](https://twitter.com/virtualswede) 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6532686) [Breaking Bad characters are interested in some products, let's see which are](http://gist.neo4j.org/?6532686) by [@fforbeck](https://twitter.com/fforbeck)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6756709) [Ditching Grandma - Graphy Accounting](http://gist.neo4j.org/?6756709) by [@ShaunDaley1](https://twitter.com/ShaunDaley1) 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6522437) [MotoGp Graph Gist](http://gist.neo4j.org/?6522437) by [@ricshouse](https://twitter.com/ricshouse)
