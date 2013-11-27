@@ -30,7 +30,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 ## Examples - Howto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?5956239) [A very simple GraphGist](http://gist.neo4j.org/?5956239)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fmeta%2FHowTo.adoc) [How to create a GraphGist - syntax examples](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fmeta%2FHowTo.adoc)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6078256) [GraphDatabases Book Neo4j 2.0 Live examples](http://gist.neo4j.org/?6078256)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7675023) [GraphDatabases Book Neo4j 2.0 Live examples](http://gist.neo4j.org/?7675023)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6725918) [LaTeX math formulas in GraphGists](http://gist.neo4j.org/?6725918)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7010516) [A gentle introduction to relational reasoning for customer-product discovery](http://gist.neo4j.org/?7010516)
 
