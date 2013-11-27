@@ -87,8 +87,8 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-philosophy/ 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6363731) [One Node Kant](http://gist.neo4j.org/?6363731)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7313331) [One Label Philosopher](http://gist.neo4j.org/?7313331)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6104546) [Plato Influences Aristotle](http://gist.neo4j.org/?6104546)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098912) [Influence within a School](http://gist.neo4j.org/?6098912)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098897) [Influence within a SchoolType](http://gist.neo4j.org/?6098897)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098905) [Influence within a SchoolTypeClass](http://gist.neo4j.org/?6098905)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098951) [Eras and Schools](http://gist.neo4j.org/?6098951)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7313355) [Plato Influences Aristotle](http://gist.neo4j.org/?7313355)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7313389) [Influence within a School](http://gist.neo4j.org/?7313389)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7676795) [Influence within a SchoolType](http://gist.neo4j.org/?7676795)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7676836) [Influence within a SchoolTypeClass](http://gist.neo4j.org/?7676836)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7676918) [Eras and Schools](http://gist.neo4j.org/?7676918)
