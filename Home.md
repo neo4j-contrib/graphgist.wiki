@@ -23,7 +23,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6532686) [Breaking Bad characters are interested in some products, let's see which are](http://gist.neo4j.org/?6532686) by [@fforbeck](https://twitter.com/fforbeck)
 * ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6756709) [Ditching Grandma - Graphy Accounting](http://gist.neo4j.org/?6756709) by [@ShaunDaley1](https://twitter.com/ShaunDaley1) 
 * ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6522437) [MotoGp Graph Gist](http://gist.neo4j.org/?6522437) by [@ricshouse](https://twitter.com/ricshouse)
-* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6768268) [European Royalty] (http://gist.neo4j.org/?6768268) by [@frant_hartm](https://twitter.com/frant_hartm)
+* ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7668617) [European Royalty] (http://gist.neo4j.org/?7668617) by [@frant_hartm](https://twitter.com/frant_hartm)
 * ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6771219) [Product Catalog](http://gist.neo4j.org/?6771219) by [@yaravind](https://twitter.com/yaravind)
 * ![](http://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6773709) [A Simple Meta-Data Model](http://gist.neo4j.org/?6773709) by [@perival](https://twitter.com/perival)
 
