@@ -86,7 +86,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 ## Philosopher graph gists
 Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-philosophy/ 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6363731) [One Node Kant](http://gist.neo4j.org/?6363731)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098929) [One Label Philosopher](http://gist.neo4j.org/?6098929)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7313331) [One Label Philosopher](http://gist.neo4j.org/?7313331)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6104546) [Plato Influences Aristotle](http://gist.neo4j.org/?6104546)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098912) [Influence within a School](http://gist.neo4j.org/?6098912)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6098897) [Influence within a SchoolType](http://gist.neo4j.org/?6098897)
