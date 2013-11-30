@@ -72,6 +72,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?5883990) [Upgrading Neoj4 1.9 to 2.0](http://gist.neo4j.org/?5883990)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6052414) [Incrementing property values while traversing](http://gist.neo4j.org/?6052414)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6113785) [Tree indexing structures with Neo4j 2.0 and labels](http://gist.neo4j.org/?6113785)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-jotomo/neo4j-gist-challenge//ordered-container/ordered-container.adoc) [Ordered Container](http://gist.neo4j.org/?github-jotomo/neo4j-gist-challenge//ordered-container/ordered-container.adoc)
 
 
 ## Fun graph gists
