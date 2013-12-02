@@ -9,7 +9,7 @@ For instructions on how to create your first graph gist, including an introducto
 
 ### GraphGist December Challenge Submissions - Categories:
 
-Entry Template:
+<!-- Entry Template: -->
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6577945) [IKEA furniture Graph](http://gist.neo4j.org/?6577945) by [@rvanbruggen](http://blog.bruggen.com)
 
 
