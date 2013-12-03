@@ -90,6 +90,9 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc) [Social Network Graph Example from Diaspora](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) [Community Graph](http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) Participants, Interests, Contributions, Events and Locations
 
+## Finance
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Bank Fraud Detection](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc)
+
 ## Recommendations
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7311739) [Business Rules / Recommendation](http://gist.neo4j.org/?7311739)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc) [Recommendation and Time Scales](http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc)
