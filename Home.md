@@ -34,7 +34,7 @@ For instructions on how to create your first graph gist, including an introducto
 #### Advanced Graph Gists
 
 
-### GraphGist Challenge Submissions
+### GraphGist September Challenge Submissions
 
 The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was run during September 2013 and had the following submissions:
 
