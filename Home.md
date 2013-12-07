@@ -24,7 +24,7 @@ For instructions on how to create your first graph gist, including an introducto
 #### Sports
 
 #### Resources
-(http://gist.neo4j.org/?7840248)[Untying the Graph Database Import Knot]
+[Untying the Graph Database Import Knot](http://gist.neo4j.org/?7840248)
 
 #### Retail
 
