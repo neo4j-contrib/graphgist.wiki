@@ -50,7 +50,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7674543) [Mystery Science Theater 3000 Actors and Characters](http://gist.neo4j.org/?7674543)by [@virtualswede](https://twitter.com/virtualswede) 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6532686) [Breaking Bad characters are interested in some products, let's see which are](http://gist.neo4j.org/?6532686) by [@fforbeck](https://twitter.com/fforbeck)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6756709) [Ditching Grandma - Graphy Accounting](http://gist.neo4j.org/?6756709) by [@ShaunDaley1](https://twitter.com/ShaunDaley1) 
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6522437) [MotoGp Graph Gist](http://gist.neo4j.org/?6522437) by [@ricshouse](https://twitter.com/ricshouse)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7869708) [MotoGp Graph Gist](http://gist.neo4j.org/?7869708) by [@ricshouse](https://twitter.com/ricshouse)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7668617) [European Royalty] (http://gist.neo4j.org/?7668617) by [@frant_hartm](https://twitter.com/frant_hartm)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7668632) [Product Catalog](http://gist.neo4j.org/?7668632) by [@yaravind](https://twitter.com/yaravind)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6773709) [A Simple Meta-Data Model](http://gist.neo4j.org/?6773709) by [@perival](https://twitter.com/perival)
