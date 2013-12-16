@@ -18,7 +18,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7943148) [The Graph of Programming Languages](http://gist.neo4j.org/?7943148) by [@aniketalhat] (https://twitter.com/aniketalhat)
 
 #### Finance
-
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) [Make documents in a graph](http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) by [@hazardj](https://twitter.com/hazardj)
 #### Life Science
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7968633) [Pharmaceutical Drugs and their Targets](http://gist.neo4j.org/?7968633) by [@joshkunken] (https://twitter.com/joshkunken)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7865910) [ Competitive Intelligence in Cancer Drug Discovery](http://gist.neo4j.org/?7865910) by [@livedataconcept] (https://twitter.com/livedataconcept)
