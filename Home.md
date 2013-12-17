@@ -32,7 +32,7 @@ For instructions on how to create your first graph gist, including an introducto
 #### Resources
 
 #### Retail
-
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8015026) [WineGraph](http://gist.neo4j.org/?8015026) by [@ah3rz](@ah3rz)
 #### Telecommunication
 
 #### Transport
