@@ -16,6 +16,8 @@ For instructions on how to create your first graph gist, including an introducto
 #### Education
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?ca811daa580aee95bd07) [Find the best NoSQL distribution](http://gist.neo4j.org/?ca811daa580aee95bd07) by [@galliva](https://twitter.com/galliva)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7943148) [The Graph of Programming Languages](http://gist.neo4j.org/?7943148) by [@aniketalhat] (https://twitter.com/aniketalhat)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8021754) [Organization Learning](http://gist.neo4j.org/?8021754) by [@luannem] (https://twitter.com/luannem)
+
 
 #### Finance
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) [Make documents in a graph](http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) by [@hazardj](https://twitter.com/hazardj)
