@@ -47,8 +47,8 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7821099) [To play Tic Tac Toe ! with Cypher queries](http://gist.neo4j.org/?7821099) by [@SylvainRoussy] ()
 
 #### Other
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8007635) [People, books and cities](http://gist.neo4j.org/?8007635) by [@p3rnilla] (www.twitter.com/p3rnilla)
-https://gist.github.com/Pimsepinnen/8007635
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8007635) [People, books and cities](http://gist.neo4j.org/?8007635) by [@p3rnilla] (https://twitter.com/p3rnilla)
+
 
 
 ### GraphGist September Challenge Submissions
