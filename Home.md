@@ -48,8 +48,7 @@ For instructions on how to create your first graph gist, including an introducto
 
 #### Other
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8007635) [People, books and cities](http://gist.neo4j.org/?8007635) by [@p3rnilla] (https://twitter.com/p3rnilla)
-
-
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8065763) [User, Functions, Applications, or "Slicing onion with an axe"](http://gist.neo4j.org/?8065763) by [@karol_brejna](http://blog.atena.pl/author/karolbr)
 
 ### GraphGist September Challenge Submissions
 
