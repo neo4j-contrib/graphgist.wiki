@@ -37,7 +37,7 @@ For instructions on how to create your first graph gist, including an introducto
 #### Retail
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8015026) [WineGraph](http://gist.neo4j.org/?8015026) by [@ah3rz](@ah3rz)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8120907) [Phone store](http://gist.neo4j.org/?8120907) by [@xun91](https://twitter.com/xun91)
-
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8139605) [Single Malt Scotch Whisky](http://gist.neo4j.org/?8139605) by [@patbaumgartner](https://twitter.com/patbaumgartner)
 
 #### Telecommunication
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Network Dependency Graph](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FNetworkDataCenterManagement1.adoc) by [@kennybastani](http://www.twitter.com/kennybastani)
