@@ -33,7 +33,6 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8019511) [Alpine Skiing seasons] (http://gist.neo4j.org/?8019511) by [@pac_19] (https://twitter.com/pac_19)
 
 #### Resources
-* 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8141937) [Water Piping](http://gist.neo4j.org/?8141937) by [@shaundaley1](@shaundaley1)
 
 #### Retail
