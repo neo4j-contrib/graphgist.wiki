@@ -52,6 +52,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7840248) [Untying the Graph Database Import Knot](http://gist.neo4j.org/?7840248) by [@rvanbruggen](http://blog.bruggen.com)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7821099) [To play Tic Tac Toe ! with Cypher queries](http://gist.neo4j.org/?7821099) by [@SylvainRoussy] ()
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8112746) [Skip Lists in Cypher](http://gist.neo4j.org/?8112746) by [@wefreema](http://wes.skeweredrook.com)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8173017) [Movie Recommendations with k-NN and Cosine Similarity](http://gist.neo4j.org/?8173017) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
 
 #### Other
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8007635) [People, books and cities](http://gist.neo4j.org/?8007635) by [@p3rnilla] (https://twitter.com/p3rnilla)
