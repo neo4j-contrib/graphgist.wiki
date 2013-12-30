@@ -35,6 +35,8 @@ For instructions on how to create your first graph gist, including an introducto
 #### Resources
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8141937) [Piping Water](http://gist.neo4j.org/?8141937) by [@shaundaley1](https://twitter.com/shaundaley1)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7521440722051d915c71) [QLAMRE: Quick Look at Mainstream Renewables Energies](http://gist.neo4j.org/?7521440722051d915c71) by [@Sergio_Gijon](https://twitter.com/Sergio_Gijon)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8158724) [The graph of fire](http://gist.neo4j.org/?8158724) by [@darthvader42](https://twitter.com/darthvader42)
+
 
 #### Retail
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8015026) [WineGraph](http://gist.neo4j.org/?8015026) by [@ah3rz](@ah3rz)
