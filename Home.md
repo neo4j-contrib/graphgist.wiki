@@ -21,7 +21,7 @@ For instructions on how to create your first graph gist, including an introducto
 
 #### Politics/Elections
 
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8167705) [Legislative System Graph] by [@yaravind](https://twitter.com/yaravind)
+* (http://gist.neo4j.org/?8167705) [Legislative System Graph] by [@yaravind](https://twitter.com/yaravind)
 
 #### Finance
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) [Make documents in a graph](http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) by [@hazardj](https://twitter.com/hazardj)
