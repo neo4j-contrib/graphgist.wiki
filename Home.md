@@ -69,6 +69,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8065763) [User, Functions, Applications, or "Slicing onion with an axe"](http://gist.neo4j.org/?8065763) by [@karol_brejna](http://blog.atena.pl/author/karolbr)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7820655) [Mahabharata Characters and events](http://gist.neo4j.org/?7820655) by [@shivswami](http://twitter.com/shivswami)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8101362) [Christmas Drinks](http://gist.neo4j.org/?8101362) by [@luannem](http://twitter.com/luannem)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8012859) [Using the graph to control unique id generation](http://gist.neo4j.org/?8012859) by [@tekiegirl](http://www.jacqui.tk)
 
 
 ### GraphGist September Challenge Submissions
