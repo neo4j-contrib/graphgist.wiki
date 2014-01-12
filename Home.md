@@ -147,8 +147,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6113785) [Tree indexing structures with Neo4j 2.0 and labels](http://gist.neo4j.org/?6113785)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-jotomo/neo4j-gist-challenge//ordered-container/ordered-container.adoc) [Ordered Container](http://gist.neo4j.org/?github-jotomo/neo4j-gist-challenge//ordered-container/ordered-container.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-14493611/skills_model.adoc) [Graph Modeling](http://gist.neo4j.org/?dropbox-14493611/skills_model.adoc)
-
-http://gist.neo4j.org/?dropbox-14493611/skills_model.adoc
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8390798) [Duplicate Detection in a Collection](http://gist.neo4j.org/?8390798)
 
 ## Fun graph gists
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6009066) [The graph of all personal Neo4j Community T-Shirts](http://gist.neo4j.org/?6009066)
