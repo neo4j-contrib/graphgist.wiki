@@ -120,6 +120,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FThePublicationGraph.adoc) [The Publication Graph - Magazines, Issues, Content, Tags](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FThePublicationGraph.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7486272) [Markov Chains](http://gist.neo4j.org/?7486272)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8021580) [Courses and their dependencies](http://gist.neo4j.org/?8021580)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7543857) [Ranked rule-based subgraph matching](http://gist.neo4j.org/?7543857)
 
 
 ### Healthcare
