@@ -55,7 +55,7 @@ For instructions on how to create your first graph gist, including an introducto
 #### Telecommunication
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Network Dependency Graph](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FNetworkDataCenterManagement1.adoc) by [@kennybastani](http://www.twitter.com/kennybastani)
 
-[Amazon Web Services Global Infrastructure Graph](http://gist.neo4j.org/?8526106) by [@AIDANJCASEY](http://www.twitter.com/AIDANJCASEY)
+* ![][Amazon Web Services Global Infrastructure Graph](http://gist.neo4j.org/?8526106) by [@AIDANJCASEY](http://www.twitter.com/AIDANJCASEY)
 
 #### Transport
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8078133) [Tokyo Metro Subway System](http://gist.neo4j.org/?8078133) by [@joshkunken](http://www.twitter.com/joshkunken)
