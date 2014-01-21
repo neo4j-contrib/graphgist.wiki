@@ -22,7 +22,7 @@ For instructions on how to create your first graph gist, including an introducto
 
 #### Politics/Elections
 
-* (http://gist.neo4j.org/?8167705) [Legislative System Graph] by [@yaravind](https://twitter.com/yaravind)
+* ![](http://gist.neo4j.org/?8167705) [Legislative System Graph] by [@yaravind](https://twitter.com/yaravind)
 
 #### Finance
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) [Make documents in a graph](http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) by [@hazardj](https://twitter.com/hazardj)
@@ -56,7 +56,7 @@ For instructions on how to create your first graph gist, including an introducto
 #### Telecommunication
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Network Dependency Graph](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FNetworkDataCenterManagement1.adoc) by [@kennybastani](http://www.twitter.com/kennybastani)
 
-* (http://gist.neo4j.org/?8526106) [Amazon Web Services Global Infrastructure Graph] by [@AIDANJCASEY](https://twitter.com/AIDANJCASEY)
+* ![](http://gist.neo4j.org/?8526106) [Amazon Web Services Global Infrastructure Graph] by [@AIDANJCASEY](https://twitter.com/AIDANJCASEY)
 
 #### Transport
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8078133) [Tokyo Metro Subway System](http://gist.neo4j.org/?8078133) by [@joshkunken](http://www.twitter.com/joshkunken)
