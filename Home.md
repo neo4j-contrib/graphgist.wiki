@@ -38,6 +38,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8412907) [Project Management](http://gist.neo4j.org/?8412907) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
 
 #### Sports
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8390148) [PSU 2014 Football Season] (http://gist.neo4j.org/?8390148) by [@ChelseaHallinan] (https://twitter.com/ChelseaHallinan)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8019511) [Alpine Skiing seasons] (http://gist.neo4j.org/?8019511) by [@pac_19] (https://twitter.com/pac_19)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?167380d216f082ee454b) [NBA Sneakers] (http://gist.neo4j.org/?167380d216f082ee454b) by [@luisrodrigar] (https://twitter.com/luisrodrigar) and [@Sergio_Gijon] (https://twitter.com/Sergio_Gijon)
 
