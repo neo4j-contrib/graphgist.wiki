@@ -36,6 +36,7 @@ For instructions on how to create your first graph gist, including an introducto
 #### Manufacturing
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7985887) [Christmas Gist - Supply Chain](http://gist.neo4j.org/?7985887) by [@PascaleScheurer](https://twitter.com/PascaleScheurer)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8412907) [Project Management](http://gist.neo4j.org/?8412907) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8579867) [Car Manufacturers 2013](http://gist.neo4j.org/?8579867) by [@fernanvic1](https://twitter.com/fernanvic1)
 
 #### Sports
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8390148) [PSU 2014 Football Season] (http://gist.neo4j.org/?8390148) by [@ChelseaHallinan] (https://twitter.com/ChelseaHallinan)
