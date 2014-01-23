@@ -27,6 +27,9 @@ For instructions on how to create your first graph gist, including an introducto
 #### Finance
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) [Make documents in a graph](http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) by [@hazardj](https://twitter.com/hazardj)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Bank Fraud Detection](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) by [@kennybastani](http://www.twitter.com/kennybastani)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8582664) [Finance and Asset Management](http://gist.neo4j.org/?8582664) by [@rushugroup] (https://twitter.com/rushugroup)
+
+
 
 #### Life Science
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7968633) [Pharmaceutical Drugs and their Targets](http://gist.neo4j.org/?7968633) by [@joshkunken] (https://twitter.com/joshkunken)
