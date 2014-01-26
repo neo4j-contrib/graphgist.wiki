@@ -67,6 +67,7 @@ For instructions on how to create your first graph gist, including an introducto
 #### Transport
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8078133) [Tokyo Metro Subway System](http://gist.neo4j.org/?8078133) by [@joshkunken](http://www.twitter.com/joshkunken)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8159102) [Bombay Railway Routes](http://gist.neo4j.org/?8159102) by [@luannem](http://www.twitter.com/luannem)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?09520d20fbe707951e1b) [Trekking and Mountaineering routing](http://gist.neo4j.org/?09520d20fbe707951e1b) by [@shantaramw](https://twitter.com/shantaramw)
 
 #### Advanced Graph Gists
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7840248) [Untying the Graph Database Import Knot](http://gist.neo4j.org/?7840248) by [@rvanbruggen](http://blog.bruggen.com)
