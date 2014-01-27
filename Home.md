@@ -83,7 +83,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8101362) [Christmas Drinks](http://gist.neo4j.org/?8101362) by [@luannem](http://twitter.com/luannem)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8012859) [Using the graph to control unique id generation](http://gist.neo4j.org/?8012859) by [@tekiegirl](http://www.jacqui.tk)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8540860) [Open Source Licensing Graph](http://gist.neo4j.org/?8540860) by [@rvanbruggen](http://blog.bruggen.com)
-
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8652179) [The Cure cypher examples](http://gist.neo4j.org/?8652179) by [@laurentforet](http://dev.coop)
 
 ### GraphGist September Challenge Submissions
 
