@@ -38,7 +38,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8176106) [Medicine & drugs classification for the Central Hospital of Asturias](http://gist.neo4j.org/?8176106) by [@Roqueeeeee](https://twitter.com/Roqueeeeee) and [@luigi9215](https://twitter.com/luigi9215)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?ddc80a55aaac23095705) [Plant classification database](http://gist.neo4j.org/?ddc80a55aaac23095705) by [@glesica](https://twitter.com/glesica)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8703821) [Plant explorer](http://gist.neo4j.org/?8703821) by [@widged](https://twitter.com/widged)
-
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8721072) [Exploring cat pedigrees](http://gist.neo4j.org/?8721072) by [@jankrag](https://twitter.com/jankrag)
 
 #### Manufacturing
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7985887) [Christmas Gist - Supply Chain](http://gist.neo4j.org/?7985887) by [@PascaleScheurer](https://twitter.com/PascaleScheurer)
