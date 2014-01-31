@@ -73,6 +73,8 @@ For instructions on how to create your first graph gist, including an introducto
 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8658297)[Tor Network Graph](http://gist.neo4j.org/?8658297) by [@ESOUFY](https://twitter.com/esoufy)
 
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8733669) [Mobile Operators in India](http://gist.neo4j.org/?8733669) by [@rushugroup] (https://twitter.com/rushugroup)
+
 #### Transport
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8078133) [Tokyo Metro Subway System](http://gist.neo4j.org/?8078133) by [@joshkunken](http://www.twitter.com/joshkunken)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8159102) [Bombay Railway Routes](http://gist.neo4j.org/?8159102) by [@luannem](http://www.twitter.com/luannem)
