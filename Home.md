@@ -29,6 +29,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Bank Fraud Detection](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) by [@kennybastani](http://www.twitter.com/kennybastani)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8582664) [Finance and Asset Management](http://gist.neo4j.org/?8582664) by [@rushugroup] (https://twitter.com/rushugroup)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8724726) [Graphing our way through the ICIJ offshore jurisdiction data](http://gist.neo4j.org/?8724726) by [@hermansm] (https://twitter.com/hermansm)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neorj.org/?8116155) [Options Trading As A Graph](http://gist.neo4j.org/?8116155) by [@lyonwj](https://twitter.com/lyonwj)
 
 
 #### Life Science
