@@ -39,7 +39,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?ddc80a55aaac23095705) [Plant classification database](http://gist.neo4j.org/?ddc80a55aaac23095705) by [@glesica](https://twitter.com/glesica)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8703821) [Plant explorer](http://gist.neo4j.org/?8703821) by [@widged](https://twitter.com/widged)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8721072) [Exploring cat pedigrees](http://gist.neo4j.org/?8721072) by [@jankrag](https://twitter.com/jankrag)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8748719) [DoctorFinder!](http://gist.neo4j.org/?8721072) by [@fbiville](https://twitter.com/fbiville) on behalf of the kick-ass VIDAL team
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8748719) [DoctorFinder!](http://gist.neo4j.org/?8748719) by [@fbiville](https://twitter.com/fbiville) on behalf of the kick-ass VIDAL team
 
 #### Manufacturing
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7985887) [Christmas Gist - Supply Chain](http://gist.neo4j.org/?7985887) by [@PascaleScheurer](https://twitter.com/PascaleScheurer)
