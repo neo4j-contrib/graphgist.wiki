@@ -103,6 +103,9 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8652179) [The Cure cypher examples](http://gist.neo4j.org/?8652179) by [@laurentforet](http://dev.coop)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8666304) [Wikipedia Tries and Intellisense](http://gist.neo4j.org/?8666304) by [@cskardon](http://xclave.co.uk)
 
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8640853) [Embedded Metamodel Subgraphs in the FactMiners Social-Game Ecosystem - Part 1 of 2](http://gist.neo4j.org/?8640853) by [@Jim_Salmons](http://www.SoftalkApple.com)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7817558) [Embedded Metamodel Subgraphs in the FactMiners Social-Game Ecosystem - Part 2 of 2](http://gist.neo4j.org/?7817558) by [@Jim_Salmons](http://www.SoftalkApple.com)
+
 ### GraphGist September Challenge Submissions
 
 The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was run during September 2013 and had the following submissions:
