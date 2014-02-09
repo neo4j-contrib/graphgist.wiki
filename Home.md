@@ -74,6 +74,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8733669) [Mobile Operators in India](http://gist.neo4j.org/?8733669) by [@rushugroup] (https://twitter.com/rushugroup)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8742960) [Geoptima Event Log Collection Data Management](http://gist.neo4j.org/?8742960) by [@craigtaverner] (https://twitter.com/craigtaverner)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8681308) [Issue Tracking with Graphs](http://gist.neo4j.org/?8681308) by [@SurrealAnalysis](https://twitter.com/surrealanalysis)
+
 #### Transport
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8078133) [Tokyo Metro Subway System](http://gist.neo4j.org/?8078133) by [@joshkunken](http://www.twitter.com/joshkunken)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8159102) [Bombay Railway Routes](http://gist.neo4j.org/?8159102) by [@luannem](http://www.twitter.com/luannem)
