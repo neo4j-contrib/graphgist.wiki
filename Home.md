@@ -199,3 +199,6 @@ Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-p
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7676795) [Influence within a SchoolType](http://gist.neo4j.org/?7676795)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7676836) [Influence within a SchoolTypeClass](http://gist.neo4j.org/?7676836)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7676918) [Eras and Schools](http://gist.neo4j.org/?7676918)
+
+## Art graph gist
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-inserpio/gists//neo4art.adoc) [Van Gogh's Journey](http://gist.neo4j.org/?github-inserpio/gists//neo4art.adoc) by [@inserpio](https://twitter.com/inserpio)
