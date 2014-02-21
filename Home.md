@@ -73,7 +73,6 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8658297)[Tor Network Graph](http://gist.neo4j.org/?8658297) by [@ESOUFY](https://twitter.com/esoufy)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8733669) [Mobile Operators in India](http://gist.neo4j.org/?8733669) by [@rushugroup] (https://twitter.com/rushugroup)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8742960) [Geoptima Event Log Collection Data Management](http://gist.neo4j.org/?8742960) by [@craigtaverner] (https://twitter.com/craigtaverner)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8681308) [Issue Tracking with Graphs](http://gist.neo4j.org/?8681308) by [@SurrealAnalysis](https://twitter.com/surrealanalysis)
 
 #### Transport
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8078133) [Tokyo Metro Subway System](http://gist.neo4j.org/?8078133) by [@joshkunken](http://www.twitter.com/joshkunken)
@@ -102,6 +101,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8666304) [Wikipedia Tries and Intellisense](http://gist.neo4j.org/?8666304) by [@cskardon](http://xclave.co.uk)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8640853) [Embedded Metamodel Subgraphs in the FactMiners Social-Game Ecosystem - Part 1 of 2](http://gist.neo4j.org/?8640853) by [@Jim_Salmons](http://www.SoftalkApple.com)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7817558) [Embedded Metamodel Subgraphs in the FactMiners Social-Game Ecosystem - Part 2 of 2](http://gist.neo4j.org/?7817558) by [@Jim_Salmons](http://www.SoftalkApple.com)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8681308) [Issue Tracking with Graphs](http://gist.neo4j.org/?8681308) by [@SurrealAnalysis](https://twitter.com/surrealanalysis)
 
 ### GraphGist September Challenge Submissions
 
