@@ -59,6 +59,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7521440722051d915c71) [QLAMRE: Quick Look at Mainstream Renewables Energies](http://gist.neo4j.org/?7521440722051d915c71) by [@Sergio_Gijon](https://twitter.com/Sergio_Gijon)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8158724) [The graph of fire](http://gist.neo4j.org/?8158724) by [@darthvader42](https://twitter.com/darthvader42)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8630438) [EPublishing: A graphical approach to digital publications](http://gist.neo4j.org/?8630438) by [@deepeshk79](https://twitter.com/DeepeshKuruppat)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9171581) [Master of Pancakes: Finding missing ingredients for recipes](http://gist.neo4j.org/?9171581) by [@boggle](https://twitter.com/boggle)
 
 #### Retail
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8015026) [WineGraph](http://gist.neo4j.org/?8015026) by [@ah3rz](@ah3rz)
