@@ -182,6 +182,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-14493611/skills_model.adoc) [Graph Modeling](http://gist.neo4j.org/?dropbox-14493611/skills_model.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8390798) [Duplicate Detection in a Collection](http://gist.neo4j.org/?8390798)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8972183) [Union and Intersection of bipartite networks](http://gist.neo4j.org/?8972183)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9263624) [SO: Histograms of Publication Workflows](http://gist.neo4j.org/?9263624)
 
 ## Fun graph gists
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6009066) [The graph of all personal Neo4j Community T-Shirts](http://gist.neo4j.org/?6009066)
