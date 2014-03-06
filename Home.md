@@ -175,6 +175,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 
 ## Tutorials
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9362989) [Random Result Order](http://gist.neo4j.org/?9362989)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9269173) [Result Projection to JSON Documents](http://gist.neo4j.org/?9269173) by Robert Herschke @ etecture
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc) [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?5883990) [Upgrading Neoj4 1.9 to 2.0](http://gist.neo4j.org/?5883990)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6052414) [Incrementing property values while traversing](http://gist.neo4j.org/?6052414)
