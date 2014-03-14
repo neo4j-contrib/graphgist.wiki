@@ -195,6 +195,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6210590) [The Astérix GraphGist](http://gist.neo4j.org/?6210590)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7201286) [Pokémon X & Y](http://gist.neo4j.org/?7201286)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7598989) [The Harry Potter world](http://gist.neo4j.org/?7598989)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?4fe6d6453383008e95bb) [Rock-Paper-Scissors-Lizard-Spock](http://gist.neo4j.org/?4fe6d6453383008e95bb)
 
 ## Philosopher graph gists
 Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-philosophy/ 
