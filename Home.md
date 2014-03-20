@@ -90,6 +90,9 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8173017) [Movie Recommendations with k-NN and Cosine Similarity](http://gist.neo4j.org/?8173017) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8389170) [Small Social Networking Website](http://gist.neo4j.org/?8389170) by [@RaulEstrada](https://twitter.com/raulestrada_93)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?76d0043072143a53d789) [Graph modelization of Neo4j internal storage](http://gist.neo4j.org/?76d0043072143a53d789) by [@geraudster](https://twitter.com/geraudster)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9641340) [Automatic property-based schema and inheritance detection in Structr](http://gist.neo4j.org/?9641340) by [@cmor_](https://twitter.com/cmor_)
+
+
 
 #### Other
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8007635) [People, books and cities](http://gist.neo4j.org/?8007635) by [@p3rnilla] (https://twitter.com/p3rnilla)
