@@ -107,6 +107,8 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8640853) [Embedded Metamodel Subgraphs in the FactMiners Social-Game Ecosystem - Part 1 of 2](http://gist.neo4j.org/?8640853) by [@Jim_Salmons](http://www.SoftalkApple.com)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7817558) [Embedded Metamodel Subgraphs in the FactMiners Social-Game Ecosystem - Part 2 of 2](http://gist.neo4j.org/?7817558) by [@Jim_Salmons](http://www.SoftalkApple.com)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8681308) [Issue Tracking with Graphs](http://gist.neo4j.org/?8681308) by [@SurrealAnalysis](https://twitter.com/surrealanalysis)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9840876) [Business Hours / Opening Hours Graph #1 (More verbose, More flexible)](http://gist.neo4j.org/?9840876) by [@thomasf](https://twitter.com/thomasf)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9852400) [Business Hours / Opening Hours Graph #2 (simpler approach)](http://gist.neo4j.org/?9852400) by [@thomasf](https://twitter.com/thomasf)
 
 ### GraphGist September Challenge Submissions
 
