@@ -46,6 +46,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8412907) [Project Management](http://gist.neo4j.org/?8412907) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8579867) [Car Manufacturers 2013](http://gist.neo4j.org/?8579867) by [@fernanvic1](https://twitter.com/fernanvic1)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?f04170a4422137960b49) [Device manufacture trends](http://gist.neo4j.org/?f04170a4422137960b49) by [@shantaramw](https://twitter.com/shantaramw)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9909328) [Managing a (Product) Hierarchy](http://gist.neo4j.org/?9909328) by [@rvanbruggen](https://twitter.com/rvanbruggen)
 
 #### Sports
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8390148) [PSU 2014 Football Season] (http://gist.neo4j.org/?8390148) by [@ChelseaHallinan] (https://twitter.com/ChelseaHallinan)
