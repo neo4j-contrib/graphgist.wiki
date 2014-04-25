@@ -181,6 +181,8 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7311739) [Business Rules / Recommendation](http://gist.neo4j.org/?7311739)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc) [Recommendation and Time Scales](http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc)
 
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?11289752) [Movie recommendations based on User-Actor likes and Actor-Movie-play times](http://gist.neo4j.org/?11289752)
+
 ## Tutorials
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9362989) [Random Result Order](http://gist.neo4j.org/?9362989)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9269173) [Result Projection to JSON Documents](http://gist.neo4j.org/?9269173) by Robert Herschke @ etecture
