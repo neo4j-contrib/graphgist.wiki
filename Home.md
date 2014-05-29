@@ -29,6 +29,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Bank Fraud Detection](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) by [@kennybastani](http://www.twitter.com/kennybastani)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8582664) [Finance and Asset Management](http://gist.neo4j.org/?8582664) by [@rushugroup] (https://twitter.com/rushugroup)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8724726) [Graphing our way through the ICIJ offshore jurisdiction data](http://gist.neo4j.org/?8724726) by [@hermansm] (https://twitter.com/hermansm)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?d2bd983035fd4757d1c2) [How to use Neo4j to analyse the Offshore Leaks : the case of Azerbaijan](http://gist.neo4j.org/?d2bd983035fd4757d1c2) by [@jvilledieu] (https://twitter.com/jvilledieu)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neorj.org/?8116155) [Options Trading As A Graph](http://gist.neo4j.org/?8116155) by [@lyonwj](https://twitter.com/lyonwj)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neorj.org/?3ad4cb2e3187ab21416b) [Credit Card Fraud Detection](http://gist.neo4j.org/?3ad4cb2e3187ab21416b) by [@jvilledieu](https://twitter.com/jvilledieu)
 
