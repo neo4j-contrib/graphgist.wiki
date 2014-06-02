@@ -112,6 +112,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8681308) [Issue Tracking with Graphs](http://gist.neo4j.org/?8681308) by [@SurrealAnalysis](https://twitter.com/surrealanalysis)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9840876) [Business Hours / Opening Hours Graph #1 (More verbose, More flexible)](http://gist.neo4j.org/?9840876) by [@thomasf](https://twitter.com/thomasf)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9852400) [Business Hours / Opening Hours Graph #2 (simpler approach)](http://gist.neo4j.org/?9852400) by [@thomasf](https://twitter.com/thomasf)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?774e68df235f32e4db5a) [Dem-O Bones are CONNECTED!](http://gist.neo4j.org/?774e68df235f32e4db5a) by [@rvanbruggen](https://twitter.com/rvanbruggen)
 
 ### GraphGist September Challenge Submissions
 
