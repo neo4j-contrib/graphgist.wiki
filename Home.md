@@ -176,6 +176,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 ## Finance
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Bank Fraud Detection](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9483247) [Sales Funnel Analytics](http://gist.neo4j.org/?9483247)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6bae1e799484267e3c60) [Bank Fraud Detection](http://gist.neo4j.org/?6bae1e799484267e3c60)
 
 ## Network and Data Center Management
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Network Dependency Graph](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FNetworkDataCenterManagement1.adoc)
