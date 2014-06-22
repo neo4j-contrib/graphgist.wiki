@@ -14,6 +14,7 @@ For instructions on how to create your first graph gist, including an introducto
  -->
 
 #### Education
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?ca811daa580aee95bd07) [Find the best NoSQL distribution](http://gist.neo4j.org/?ca811daa580aee95bd07) by [@galliva](https://twitter.com/galliva)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7943148) [The Graph of Programming Languages](http://gist.neo4j.org/?7943148) by [@aniketalhat] (https://twitter.com/aniketalhat)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8021754) [Organization Learning](http://gist.neo4j.org/?8021754) by [@luannem] (https://twitter.com/luannem)
@@ -25,6 +26,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8167705) [Legislative System Graph](http://gist.neo4j.org/?8167705) by [@yaravind](https://twitter.com/yaravind)
 
 #### Finance
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) [Make documents in a graph](http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Source_Graph.adoc) by [@hazardj](https://twitter.com/hazardj)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Bank Fraud Detection](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) by [@kennybastani](http://www.twitter.com/kennybastani)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8582664) [Finance and Asset Management](http://gist.neo4j.org/?8582664) by [@rushugroup] (https://twitter.com/rushugroup)
@@ -33,8 +35,8 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neorj.org/?8116155) [Options Trading As A Graph](http://gist.neo4j.org/?8116155) by [@lyonwj](https://twitter.com/lyonwj)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neorj.org/?3ad4cb2e3187ab21416b) [Credit Card Fraud Detection](http://gist.neo4j.org/?3ad4cb2e3187ab21416b) by [@jvilledieu](https://twitter.com/jvilledieu)
 
-
 #### Life Science
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7968633) [Pharmaceutical Drugs and their Targets](http://gist.neo4j.org/?7968633) by [@joshkunken] (https://twitter.com/joshkunken)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7865910) [ Competitive Intelligence in Cancer Drug Discovery](http://gist.neo4j.org/?7865910) by [@livedataconcept] (https://twitter.com/livedataconcept)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8176106) [Medicine & drugs classification for the Central Hospital of Asturias](http://gist.neo4j.org/?8176106) by [@Roqueeeeee](https://twitter.com/Roqueeeeee) and [@luigi9215](https://twitter.com/luigi9215)
@@ -44,6 +46,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8748719) [DoctorFinder!](http://gist.neo4j.org/?8748719) by [@fbiville](https://twitter.com/fbiville) on behalf of the kick-ass VIDAL team
 
 #### Manufacturing
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7985887) [Christmas Gist - Supply Chain](http://gist.neo4j.org/?7985887) by [@PascaleScheurer](https://twitter.com/PascaleScheurer)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8412907) [Project Management](http://gist.neo4j.org/?8412907) by [@_nicolemargaret](https://twitter.com/_nicolemargaret)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8579867) [Car Manufacturers 2013](http://gist.neo4j.org/?8579867) by [@fernanvic1](https://twitter.com/fernanvic1)
@@ -51,6 +54,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9909328) [Managing a (Product) Hierarchy](http://gist.neo4j.org/?9909328) by [@rvanbruggen](https://twitter.com/rvanbruggen)
 
 #### Sports
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8390148) [PSU 2014 Football Season] (http://gist.neo4j.org/?8390148) by [@ChelseaHallinan] (https://twitter.com/ChelseaHallinan)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8019511) [Alpine Skiing seasons] (http://gist.neo4j.org/?8019511) by [@pac_19] (https://twitter.com/pac_19)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?167380d216f082ee454b) [NBA Sneakers] (http://gist.neo4j.org/?167380d216f082ee454b) by [@luisrodrigar] (https://twitter.com/luisrodrigar) and [@Sergio_Gijon] (https://twitter.com/Sergio_Gijon)
@@ -58,6 +62,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8493604) [League of Legends eSports - LCS] (http://gist.neo4j.org/?8493604) by [@SurrealAnalysis] (https://twitter.com/SurrealAnalysis)
 
 #### Resources
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8141937) [Piping Water](http://gist.neo4j.org/?8141937) by [@shaundaley1](https://twitter.com/shaundaley1)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7521440722051d915c71) [QLAMRE: Quick Look at Mainstream Renewables Energies](http://gist.neo4j.org/?7521440722051d915c71) by [@Sergio_Gijon](https://twitter.com/Sergio_Gijon)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8158724) [The graph of fire](http://gist.neo4j.org/?8158724) by [@darthvader42](https://twitter.com/darthvader42)
@@ -65,6 +70,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9171581) [Master of Pancakes: Finding missing ingredients for recipes](http://gist.neo4j.org/?9171581) by [@boggle](https://twitter.com/boggle)
 
 #### Retail
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8015026) [WineGraph](http://gist.neo4j.org/?8015026) by [@ah3rz](@ah3rz)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8120907) [Phone store](http://gist.neo4j.org/?8120907) by [@xun91](https://twitter.com/xun91)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8139605) [Single Malt Scotch Whisky](http://gist.neo4j.org/?8139605) by [@patbaumgartner](https://twitter.com/patbaumgartner)
@@ -72,6 +78,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8731452) [Food Recommendation](http://gist.neo4j.org/?8731452) by [@gromajus](https://twitter.com/gromajus)
 
 #### Telecommunication
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Network Dependency Graph](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FNetworkDataCenterManagement1.adoc) by [@kennybastani](http://www.twitter.com/kennybastani)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8526106) [Amazon Web Services Global Infrastructure Graph](http://gist.neo4j.org/?8526106) by [@AIDANJCASEY](https://twitter.com/AIDANJCASEY)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8658297)[Tor Network Graph](http://gist.neo4j.org/?8658297) by [@ESOUFY](https://twitter.com/esoufy)
@@ -80,6 +87,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?451b776cb3a782965a63) [Information Flow Through a Network](http://gist.neo4j.org/?451b776cb3a782965a63) by [George Lesica] (https://twitter.com/@glesica) and [William Lyon](https://twitter.com/@lyonwj)
 
 #### Transport
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8078133) [Tokyo Metro Subway System](http://gist.neo4j.org/?8078133) by [@joshkunken](http://www.twitter.com/joshkunken)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8159102) [Bombay Railway Routes](http://gist.neo4j.org/?8159102) by [@luannem](http://www.twitter.com/luannem)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?09520d20fbe707951e1b) [Trekking and Mountaineering routing](http://gist.neo4j.org/?09520d20fbe707951e1b) by [@shantaramw](https://twitter.com/shantaramw)
@@ -88,6 +96,7 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8635758) [TransMilenio Rapid Bus Service](http://gist.neo4j.org/?8748091) by [@neoecos](@neoecos)
 
 #### Advanced Graph Gists
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7840248) [Untying the Graph Database Import Knot](http://gist.neo4j.org/?7840248) by [@rvanbruggen](http://blog.bruggen.com)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7821099) [To play Tic Tac Toe ! with Cypher queries](http://gist.neo4j.org/?7821099) by [@SylvainRoussy] ()
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8112746) [Skip Lists in Cypher](http://gist.neo4j.org/?8112746) by [@wefreema](http://wes.skeweredrook.com)
@@ -96,9 +105,8 @@ For instructions on how to create your first graph gist, including an introducto
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?76d0043072143a53d789) [Graph modelization of Neo4j internal storage](http://gist.neo4j.org/?76d0043072143a53d789) by [@geraudster](https://twitter.com/geraudster)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9641340) [Automatic property-based schema and inheritance detection in Structr](http://gist.neo4j.org/?9641340) by [@cmor_](https://twitter.com/cmor_)
 
-
-
 #### Other
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8007635) [People, books and cities](http://gist.neo4j.org/?8007635) by [@p3rnilla] (https://twitter.com/p3rnilla)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8065763) [User, Functions, Applications, or "Slicing onion with an axe"](http://gist.neo4j.org/?8065763) by [@karol_brejna](http://blog.atena.pl/author/karolbr)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7820655) [Mahabharata Characters and events](http://gist.neo4j.org/?7820655) by [@shivswami](http://twitter.com/shivswami)
@@ -135,13 +143,15 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6773709) [A Simple Meta-Data Model](http://gist.neo4j.org/?6773709) by [@perival](https://twitter.com/perival)
 
 ## Examples - Howto
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?5956239) [A very simple GraphGist](http://gist.neo4j.org/?5956239)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fmeta%2FHowTo.adoc) [How to create a GraphGist - syntax examples](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fmeta%2FHowTo.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7675023) [GraphDatabases Book Neo4j 2.0 Live examples](http://gist.neo4j.org/?7675023)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6725918) [LaTeX math formulas in GraphGists](http://gist.neo4j.org/?6725918)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7010516) [A gentle introduction to relational reasoning for customer-product discovery](http://gist.neo4j.org/?7010516)
 
-## Different graph problem designs 
+## Different graph problem designs
+
 ** [some from the Neo4j Manual](http://docs.neo4j.org/chunked/milestone/data-modeling-examples.html)*
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FTVShowGraph.adoc) [TV Show Graph](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FTVShowGraph.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?5894702) [RoleBasedAccess Control with reconciliation](http://gist.neo4j.org/?5894702)
@@ -163,32 +173,36 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8021580) [Courses and their dependencies](http://gist.neo4j.org/?8021580)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7543857) [Ranked rule-based subgraph matching](http://gist.neo4j.org/?7543857)
 
-
 ### Healthcare
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6306397) [Healthcare Doctor Graph](http://gist.neo4j.org/?6306397)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?24d0c8032389c7e52f9f) [Metabolic Pathways in bioinformatics](http://gist.neo4j.org/?24d0c8032389c7e52f9f)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7010105) [Sickness causalities](http://gist.neo4j.org/?7010105)
 
 ### Social Networks
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc) [Social Network Graph Example from Diaspora](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) [Community Graph](http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) Participants, Interests, Contributions, Events and Locations
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) [Community Graph Participants, Interests, Contributions, Events and Locations](http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?2a5e3363b7017be6a327) [Transforming Relational to Graph at TagShout](http://gist.neo4j.org/?2a5e3363b7017be6a327) by [@rioeduardo](https://twitter.com/rioeduardo)
 
 ## Finance
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Bank Fraud Detection](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9483247) [Sales Funnel Analytics](http://gist.neo4j.org/?9483247)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6bae1e799484267e3c60) [Insurance Fraud Detection](http://gist.neo4j.org/?6bae1e799484267e3c60)
 
 ## Network and Data Center Management
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Network Dependency Graph](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FNetworkDataCenterManagement1.adoc)
 
 ## Recommendations
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7311739) [Business Rules / Recommendation](http://gist.neo4j.org/?7311739)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc) [Recommendation and Time Scales](http://gist.neo4j.org/?github-kbastani%2Fgists%2F%2Fmeta%2FTimeScaleEventMetaModel.adoc)
-
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?11289752) [Movie recommendations based on User-Actor likes and Actor-Movie-play times](http://gist.neo4j.org/?11289752)
 
 ## Tutorials
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9362989) [Random Result Order](http://gist.neo4j.org/?9362989)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9269173) [Result Projection to JSON Documents](http://gist.neo4j.org/?9269173) by Robert Herschke @ etecture
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc) [Cypher Introduction with Movie Data](http://gist.neo4j.org/?dropbox-14493611/cypher-introduction.adoc)
@@ -202,6 +216,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9263624) [SO: Histograms of Publication Workflows](http://gist.neo4j.org/?9263624)
 
 ## Fun graph gists
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6009066) [The graph of all personal Neo4j Community T-Shirts](http://gist.neo4j.org/?6009066)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6019125) [The StarWars universe](http://gist.neo4j.org/?6019125)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6029850) [The Game of Thrones world of Westeros](http://gist.neo4j.org/?6029850)
@@ -212,8 +227,8 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?4fe6d6453383008e95bb) [Rock-Paper-Scissors-Lizard-Spock](http://gist.neo4j.org/?4fe6d6453383008e95bb)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?9959119) [The Belgian Sitcom Graph: Who's Hot in "Thuis"](http://gist.neo4j.org/?9959119)
 
-
 ## Philosopher graph gists
+
 Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-philosophy/ 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6363731) [One Node Kant](http://gist.neo4j.org/?6363731)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7313331) [One Label Philosopher](http://gist.neo4j.org/?7313331)
@@ -224,4 +239,5 @@ Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-p
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7676918) [Eras and Schools](http://gist.neo4j.org/?7676918)
 
 ## Art graph gist
+
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-inserpio/gists//neo4art.adoc) [Van Gogh's Journey](http://gist.neo4j.org/?github-inserpio/gists//neo4art.adoc) by [@inserpio](https://twitter.com/inserpio)
