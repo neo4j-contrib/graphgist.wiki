@@ -1,4 +1,4 @@
-## Design Pattern - Timeline Trees (Indexing)
+## Design Pattern: Timeline Trees (Indexing)
 
 ### Intent
 
