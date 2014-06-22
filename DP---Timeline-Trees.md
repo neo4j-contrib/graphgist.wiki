@@ -1,4 +1,4 @@
-## Design Pattern: Timeline Trees (Indexing)
+## Timeline Trees (Indexing)
 
 ### Intent
 
@@ -21,16 +21,18 @@ The date (and possibly time) for each event is known.
 
 ### Structure
 
-TODO: A graphical representation of the pattern.
-Class diagrams and Interaction diagrams may be used for this purpose.
+![diagram of Timeline Tree](DP_Timeline_Tree.png)
 
 ### Participants
 
-TODO: A listing of the classes and objects used in the pattern and their roles in the design.
+Nodes for the tree itself, temporal nodes (eg, specific years, months, days)
+and time-bound event nodes.
 
 ### Collaboration
 
-TODO: A description of how classes and objects used in the pattern interact with each other.
+Each temporal node (eg, "June, 2014") has a relation from its parent (eg, "2014")
+and relations to its children (eg, "June 21, 2014"), if any.
+The bottom-level temporal node has relations to event nodes (eg, "GraphDB Meetup"), if any
 
 ### Consequences
 
