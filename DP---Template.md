@@ -7,7 +7,10 @@ TODO: A descriptive and unique name that helps in identifying and referring to t
 ## Intent
 
 TODO: A description of the goal behind the pattern and the reason for using it.
-Also Known As: Other names for the pattern.
+
+## Also Known As
+
+TODO: Other names for the pattern.
 
 ## Motivation (Forces)
 
