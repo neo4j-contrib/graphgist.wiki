@@ -1,6 +1,4 @@
-# Design Pattern Template
-
-## Pattern Name and Classification
+# Design Pattern - DP_name (DP_class)
 
 TODO: A descriptive and unique name that helps in identifying and referring to the pattern.
 
@@ -12,7 +10,7 @@ TODO: A description of the goal behind the pattern and the reason for using it.
 
 TODO: Other names for the pattern.
 
-## Motivation (Forces)
+## Motivation
 
 TODO: A scenario consisting of a problem and a context in which this pattern can be used.
 
