@@ -1,6 +1,7 @@
 ## Welcome to the GraphGist wiki!
 
 ### What is a GraphGist?
+
 Neo4j GraphGists are a way to share documents including Cypher queries. The queries can be executed in an online console. GraphGists can be used to share examples or ideas or outline a question you have.
 
 ### Getting started
@@ -38,7 +39,7 @@ For instructions on how to create your first graph gist, including an introducto
 #### Life Science
 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7968633) [Pharmaceutical Drugs and their Targets](http://gist.neo4j.org/?7968633) by [@joshkunken] (https://twitter.com/joshkunken)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7865910) [ Competitive Intelligence in Cancer Drug Discovery](http://gist.neo4j.org/?7865910) by [@livedataconcept] (https://twitter.com/livedataconcept)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7865910) [Competitive Intelligence in Cancer Drug Discovery](http://gist.neo4j.org/?7865910) by [@livedataconcept] (https://twitter.com/livedataconcept)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8176106) [Medicine & drugs classification for the Central Hospital of Asturias](http://gist.neo4j.org/?8176106) by [@Roqueeeeee](https://twitter.com/Roqueeeeee) and [@luigi9215](https://twitter.com/luigi9215)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?ddc80a55aaac23095705) [Plant classification database](http://gist.neo4j.org/?ddc80a55aaac23095705) by [@glesica](https://twitter.com/glesica)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8703821) [Plant explorer](http://gist.neo4j.org/?8703821) by [@widged](https://twitter.com/widged)
