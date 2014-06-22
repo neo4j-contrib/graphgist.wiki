@@ -1,41 +1,39 @@
 ## Sequence Lists (Traversal)
 
-### Classification
-
-TODO: A descriptive and unique name that helps in identifying and referring to the pattern.
-
 ### Intent
 
-TODO: A description of the goal behind the pattern and the reason for using it.
+Sequence Lists facilitate traversal of ordered nodes (eg, time-ordered sets of events).
 
 ### Also Known As
 
-Other names for the pattern.
+NA
 
 ### Motivation
 
-TODO: A scenario consisting of a problem and a context in which this pattern can be used.
+We have a sequence of nodes (eg, meetings).
+We want to be able to step directly from a given node
+to the following (or previous) node.
 
 ### Applicability
 
-TODO: Situations in which this pattern is usable; the context for the pattern.
+The nodes have a known, unambiguous order.
 
 ### Structure
 
-TODO: A graphical representation of the pattern.
-Class diagrams and Interaction diagrams may be used for this purpose.
+![diagram of Sequence List](http://cfcl.com/rdm/diagrams/DP_Sequence_List.png)
 
 ### Participants
 
-TODO: A listing of the classes and objects used in the pattern and their roles in the design.
+Every node in the sequence
 
 ### Collaboration
 
-TODO: A description of how classes and objects used in the pattern interact with each other.
+Each node in the sequence has a relation to its predecessor and successor nodes, if any.
 
 ### Consequences
 
-TODO: A description of the results, side effects, and trade offs caused by using the pattern.
+No additional nodes are created.
+Assuming that the sequence has N nodes, N-1 edges are created.
 
 ### Implementation
 
