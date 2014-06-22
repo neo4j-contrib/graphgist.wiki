@@ -36,7 +36,8 @@ The bottom-level temporal node has relations to event nodes (eg, "GraphDB Meetup
 
 ### Consequences
 
-TODO: A description of the results, side effects, and trade offs caused by using the pattern.
+A path of temporal nodes and connecting edges must be created to each event node.
+Typically, many of these nodes and edges will be shared.
 
 ### Implementation
 
