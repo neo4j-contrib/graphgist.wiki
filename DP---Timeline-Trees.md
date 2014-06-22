@@ -21,7 +21,7 @@ The date (and possibly time) for each event is known.
 
 ### Structure
 
-![diagram of Timeline Tree](DP_Timeline_Tree.png)
+![diagram of Timeline Tree](http://cfcl.com/rdm/diagrams/DP_Timeline_Tree.png)
 
 ### Participants
 
