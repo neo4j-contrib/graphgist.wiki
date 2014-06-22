@@ -1,4 +1,4 @@
-# Format of Design Patterns
+# Design Pattern Format
 
 The book [Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns)
 suggests a format for design patterns in software.
