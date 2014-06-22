@@ -172,6 +172,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 ### Social Networks
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc) [Social Network Graph Example from Diaspora](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FSocialNetworkGraph.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) [Community Graph](http://gist.neo4j.org/?dropbox-2900504%2Fgist.adoc) Participants, Interests, Contributions, Events and Locations
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?2a5e3363b7017be6a327) [Transforming Relational to Graph at TagShout](http://gist.neo4j.org/?2a5e3363b7017be6a327) by [@rioeduardo](https://twitter.com/rioeduardo)
 
 ## Finance
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc) [Bank Fraud Detection](http://gist.neo4j.org/?github-neo4j-contrib%2Fgists%2F%2Fother%2FBankFraudDetection.adoc)
