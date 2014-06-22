@@ -1,4 +1,4 @@
-## Design Pattern: Sequence Lists
+## Design Pattern: Sequence Lists (Traversal)
 
 ### Classification
 
