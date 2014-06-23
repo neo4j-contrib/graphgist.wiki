@@ -245,4 +245,4 @@ Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-p
 
 ## Exploring RDBMS schema using Graphs
 
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?a833d725392c5e710211) [Exploring SQL Server Adventureworks schema (http://gist.neo4j.org/?a833d725392c5e710211)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?a833d725392c5e710211) [Exploring SQL Server Adventureworks schema] (https://gist.github.com/a833d725392c5e710211.git)
