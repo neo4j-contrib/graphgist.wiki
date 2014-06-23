@@ -242,3 +242,7 @@ Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-p
 ## Art graph gist
 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?github-inserpio/gists//neo4art.adoc) [Van Gogh's Journey](http://gist.neo4j.org/?github-inserpio/gists//neo4art.adoc) by [@inserpio](https://twitter.com/inserpio)
+
+## Exploring RDBMS schema using Graphs
+
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?a833d725392c5e710211) [Exploring SQL Server Adventureworks schema (http://gist.neo4j.org/?a833d725392c5e710211)
