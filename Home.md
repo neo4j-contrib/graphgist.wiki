@@ -8,6 +8,10 @@ Neo4j GraphGists are a way to share documents including Cypher queries. The quer
 
 For instructions on how to create your first graph gist, including an introductory video, make your way over to [gist.neo4j.org](http://gist.neo4j.org/). Once you've created your own graph gist, **add it to the list below** by editing this Wiki.
 
+### [Graph of GraphGists](http://gist.neo4j.org/?ed982f1b817cb49ebbf7)
+
+May Lim authored this "Graph of GraphGists" GraphGist that takes many of the popular GraphGists and ranks them and tags them with domain and use case. This is a good place to start if you are new to GraphGists.
+
 ### [GraphGist Winter Challenge](http://www.neo4j.org/learn/graphgist_challenge) Submissions - Categories:
 
 <!-- Entry Template:
