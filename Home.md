@@ -12,7 +12,7 @@ For instructions on how to create your first graph gist, including an introducto
 
 May Lim ([@aprMAYYjun](http://twitter.com/aprmayyjun)) authored this [Graph of GraphGists](http://gist.neo4j.org/?ed982f1b817cb49ebbf7) GraphGist that takes many of the popular GraphGists and ranks them and tags them with domain and use case. This is a good place to start if you are new to GraphGists.
 
-![GraphGist domain model](https://dl.dropboxusercontent.com/s/amnujtcgxz04b1v/Screen%20Shot%202014-06-25%20at%207.07.47%20am.png)
+<a href="http://gist.neo4j.org/?ed982f1b817cb49ebbf7">![GraphGist domain model](https://dl.dropboxusercontent.com/s/amnujtcgxz04b1v/Screen%20Shot%202014-06-25%20at%207.07.47%20am.png)</a>
 
 ### [GraphGist Winter Challenge](http://www.neo4j.org/learn/graphgist_challenge) Submissions - Categories:
 
