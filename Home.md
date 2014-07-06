@@ -252,3 +252,7 @@ Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-p
 ## Exploring RDBMS schema using Graphs
 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?a833d725392c5e710211) [Exploring SQL Server Adventureworks schema] (http://gist.neo4j.org/?a833d725392c5e710211)
+
+## Tour de France 2014
+
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?b8c7114d8c9b76b6a4e0) [TDF 2014] (http://gist.neo4j.org/?b8c7114d8c9b76b6a4e0) by [@inserpio](https://twitter.com/inserpio)
