@@ -255,4 +255,4 @@ Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-p
 
 ## Tour de France 2014
 
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?b8c7114d8c9b76b6a4e0) [TDF 2014] (http://gist.neo4j.org/?b8c7114d8c9b76b6a4e0) by [@inserpio](https://twitter.com/inserpio)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?b8c7114d8c9b76b6a4e0) [TDF 2014](http://gist.neo4j.org/?b8c7114d8c9b76b6a4e0) by [@inserpio](https://twitter.com/inserpio)
