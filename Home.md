@@ -179,6 +179,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7486272) [Markov Chains](http://gist.neo4j.org/?7486272)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8021580) [Courses and their dependencies](http://gist.neo4j.org/?8021580)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7543857) [Ranked rule-based subgraph matching](http://gist.neo4j.org/?7543857)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?0278fc6cbba43c4bf964) [Recruitment graph model](http://gist.neo4j.org/?0278fc6cbba43c4bf964)
 
 ### Healthcare
 
