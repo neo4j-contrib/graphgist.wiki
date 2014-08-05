@@ -229,7 +229,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6019125) [The StarWars universe](http://gist.neo4j.org/?6019125)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6029850) [The Game of Thrones world of Westeros](http://gist.neo4j.org/?6029850)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6029939) [A small graph of Belgian Beer](http://gist.neo4j.org/?6029939)
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6210590) [The Astérix GraphGist](http://gist.neo4j.org/?6210590)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6210590) [The Astérix GraphGist](http://gist.neo4j.org/?6210590) by [@sfrechette](https://twitter.com/sfrechette)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7201286) [Pokémon X & Y](http://gist.neo4j.org/?7201286)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?7598989) [The Harry Potter world](http://gist.neo4j.org/?7598989)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?4fe6d6453383008e95bb) [Rock-Paper-Scissors-Lizard-Spock](http://gist.neo4j.org/?4fe6d6453383008e95bb)
