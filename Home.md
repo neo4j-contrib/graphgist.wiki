@@ -83,6 +83,7 @@ May Lim ([@aprMAYYjun](http://twitter.com/aprmayyjun)) authored this [Graph of G
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8139605) [Single Malt Scotch Whisky](http://gist.neo4j.org/?8139605) by [@patbaumgartner](https://twitter.com/patbaumgartner)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8650212) [Soft Drinks](http://gist.neo4j.org/?8650212) by [@fernanvic1](https://twitter.com/fernanvic1)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8731452) [Food Recommendation](http://gist.neo4j.org/?8731452) by [@gromajus](https://twitter.com/gromajus)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6873cf244c0611533029) [Reshipping Scam Detection](http://gist.neo4j.org/?6873cf244c0611533029) by [@jvilledieu](https://twitter.com/jvilledieu)
 
 #### Telecommunication
 
