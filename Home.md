@@ -32,6 +32,7 @@ May Lim ([@aprMAYYjun](http://twitter.com/aprmayyjun)) authored this [Graph of G
 #### Politics/Elections
 
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8167705) [Legislative System Graph](http://gist.neo4j.org/?8167705) by [@yaravind](https://twitter.com/yaravind)
+* ![](http://gist.neo4j.org/?https%3A%2F%2Fgist.githubusercontent.com%2Frvanbruggen%2Fc82d0a68d32cf3067706%2Fraw%2Fe05fa4ff92c1822acac87593f058a06f0798f141%2FMiddle%2520East%2520GraphGist.adoc)[Friends and Foes in the Middle East] (http://gist.neo4j.org/?https%3A%2F%2Fgist.githubusercontent.com%2Frvanbruggen%2Fc82d0a68d32cf3067706%2Fraw%2Fe05fa4ff92c1822acac87593f058a06f0798f141%2FMiddle%2520East%2520GraphGist.adoc) by[@rvanbruggen](https://twitter.com/rvanbruggen)
 
 #### Finance
 
