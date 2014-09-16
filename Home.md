@@ -28,6 +28,7 @@ May Lim ([@aprMAYYjun](http://twitter.com/aprmayyjun)) authored this [Graph of G
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8182930) [Interpreting Citation Patterns in Academic Publications: A research aid](http://gist.neo4j.org/?8182930) by jjaderberg
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8175873) [Degrees offered by the University of Oviedo](http://gist.neo4j.org/?8175873) by [@leyvanegri](https://twitter.com/leyvanegri)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?1558d1e0fd6f96f78b77) [Planning graph for schools](http://gist.neo4j.org/?1558d1e0fd6f96f78b77) by [@TAuel](https://twitter.com/TAuel)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?f6c747173450505a5a54) [Learning Cypher with San Francisco Bay Map](http://gist.neo4j.org/?f6c747173450505a5a54) by [Richard Kuo](https://kuotie@gmail.com)
 
 #### Politics/Elections
 
