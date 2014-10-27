@@ -54,6 +54,7 @@ May Lim ([@aprMAYYjun](http://twitter.com/aprmayyjun)) authored this [Graph of G
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8703821) [Plant explorer](http://gist.neo4j.org/?8703821) by [@widged](https://twitter.com/widged)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8721072) [Exploring cat pedigrees](http://gist.neo4j.org/?8721072) by [@jankrag](https://twitter.com/jankrag)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8748719) [DoctorFinder!](http://gist.neo4j.org/?8748719) by [@fbiville](https://twitter.com/fbiville) on behalf of the kick-ass VIDAL team
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?192f1e8af5723d3d73c5) [What do great white sharks eat?](http://gist.neo4j.org/?192f1e8af5723d3d73c5) by [@jhpoelen](https://github.com/jhpoelen) of [Global Biotic Interactions](http://globalbioticinteractions.org)
 
 #### Manufacturing
 
