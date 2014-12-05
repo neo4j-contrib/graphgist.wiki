@@ -236,6 +236,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 
 ## Fun graph gists
 
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?c43ade7d259a77fe49a8) [The Hobbit, or to Nodes and Back Again](http://gist.neo4j.org/?c43ade7d259a77fe49a8)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6009066) [The graph of all personal Neo4j Community T-Shirts](http://gist.neo4j.org/?6009066)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6019125) [The StarWars universe](http://gist.neo4j.org/?6019125)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?6029850) [The Game of Thrones world of Westeros](http://gist.neo4j.org/?6029850)
