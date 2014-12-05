@@ -102,6 +102,8 @@ May Lim ([@aprMAYYjun](http://twitter.com/aprmayyjun)) authored this [Graph of G
 
 #### Transport
 
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?1c95e152849dc05cff77) [Uber vs. Lyft: Doing Evil with Graphs]
+(http://gist.neo4j.org/?1c95e152849dc05cff77) by [@kevinvangundy](http://www.twitter.com/kevinvangundy)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8078133) [Tokyo Metro Subway System](http://gist.neo4j.org/?8078133) by [@joshkunken](http://www.twitter.com/joshkunken)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?8159102) [Bombay Railway Routes](http://gist.neo4j.org/?8159102) by [@luannem](http://www.twitter.com/luannem)
 * ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?09520d20fbe707951e1b) [Trekking and Mountaineering routing](http://gist.neo4j.org/?09520d20fbe707951e1b) by [@shantaramw](https://twitter.com/shantaramw)
