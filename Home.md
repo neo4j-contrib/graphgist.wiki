@@ -22,7 +22,7 @@ May Lim ([@aprMAYYjun](http://twitter.com/aprmayyjun)) authored this [Graph of G
 
 #### Identity and Access Management
 
-* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?4471127413fd724ed0a3) [Neo4j for Entitlements and Access Control](http://gist.neo4j.org/?4471127413fd724ed0a3) by [@kennybastani](https://twitter.com/kennybastani) and [@ArcibelLuzbel](https://twitter.com/ArcibelLuzbel)
+* ![](https://graphgist-status.herokuapp.com/?url=http://gist.neo4j.org/?4471127413fd724ed0a3) [Entitlements and Access Control](http://gist.neo4j.org/?4471127413fd724ed0a3) by [@kennybastani](https://twitter.com/kennybastani) and [@ArcibelLuzbel](https://twitter.com/ArcibelLuzbel)
 
 #### Education
 
