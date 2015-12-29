@@ -6,7 +6,7 @@ Neo4j GraphGists are a way to share documents including Cypher queries. The quer
 
 ### Getting started
 
-For instructions on how to create your first graph gist, including an introductory video, make your way over to [gist.neo4j.org](http://gist.neo4j.org/). Once you've created your own graph gist, **add it to the list below** by editing this Wiki.
+For instructions on how to create your first graph gist, including an introductory video, make your way over to [portal.graphgist.org](http://portal.graphgist.org/). Once you've created your own graph gist, **add it to the list below** by editing this Wiki.
 
 ### 
 
@@ -14,7 +14,7 @@ May Lim ([@aprMAYYjun](http://twitter.com/aprmayyjun)) authored this [Graph of G
 
 <a href="http://neo4j.com/graphgist/ed982f1b817cb49ebbf7">![GraphGist domain model](https://dl.dropboxusercontent.com/s/amnujtcgxz04b1v/Screen%20Shot%202014-06-25%20at%207.07.47%20am.png)</a>
 
-### [GraphGist Winter Challenge](http://www.neo4j.org/learn/graphgist_challenge) Submissions - Categories:
+### [GraphGist Winter Challenge](https://web.archive.org/web/20150523064217/http://www.neo4j.org/learn/graphgist_challenge) Submissions - Categories:
 
 <!-- Entry Template:
 * ![](https://graphgist-status.herokuapp.com/?url=http://neo4j.com/graphgist/6577945) [IKEA furniture Graph](http://neo4j.com/graphgist/6577945) by [@rvanbruggen](http://blog.bruggen.com)
@@ -145,7 +145,7 @@ May Lim ([@aprMAYYjun](http://twitter.com/aprmayyjun)) authored this [Graph of G
 
 ### GraphGist September Challenge Submissions
 
-The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was run during September 2013 and had the following submissions:
+The [GraphGist Challenge](https://web.archive.org/web/20150523064217/http://www.neo4j.org/learn/graphgist_challenge) was run during September 2013 and had the following submissions:
 
 * ![](https://graphgist-status.herokuapp.com/?url=http://neo4j.com/graphgist/7667544) [Holiday Resorts](http://neo4j.com/graphgist/7667544)  by [Raju Rama Krishna](http://javatroops.blogspot.in/2013/03/neo4j-graph-case-study-facebook-trip.html) 
 * ![](https://graphgist-status.herokuapp.com/?url=http://neo4j.com/graphgist/7674302) [Sports League](http://neo4j.com/graphgist/7674302)  by [@yaravind](https://twitter.com/yaravind)
@@ -173,7 +173,7 @@ The [GraphGist Challenge](http://www.neo4j.org/learn/graphgist_challenge) was ru
 
 ## Different graph problem designs
 
-** [some from the Neo4j Manual](http://docs.neo4j.org/chunked/milestone/data-modeling-examples.html)*
+** [some from the Neo4j Manual](http://neo4j.com/docs/stable/data-modeling-examples.html)*
 * ![](https://graphgist-status.herokuapp.com/?url=http://neo4j.com/graphgist/github-neo4j-contrib%2Fgists%2F%2Fother%2FTVShowGraph.adoc) [TV Show Graph](http://neo4j.com/graphgist/github-neo4j-contrib%2Fgists%2F%2Fother%2FTVShowGraph.adoc)
 * ![](https://graphgist-status.herokuapp.com/?url=http://neo4j.com/graphgist/5894702) [RoleBasedAccess Control with reconciliation](http://neo4j.com/graphgist/5894702)
 * ![](https://graphgist-status.herokuapp.com/?url=http://neo4j.com/graphgist/5878518) [Money laundering and fraud detection](http://neo4j.com/graphgist/5878518)
