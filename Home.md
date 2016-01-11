@@ -37,6 +37,7 @@ May Lim ([@aprMAYYjun](http://twitter.com/aprmayyjun)) authored this [Graph of G
 
 * ![](https://graphgist-status.herokuapp.com/?url=http://neo4j.com/graphgist/8167705) [Legislative System Graph](http://neo4j.com/graphgist/8167705) by [@yaravind](https://twitter.com/yaravind)
 * ![](https://graphgist-status.herokuapp.com/?url=http://neo4j.com/graphgist/https%3A%2F%2Fgist.githubusercontent.com%2Frvanbruggen%2Fc82d0a68d32cf3067706%2Fraw%2Fe05fa4ff92c1822acac87593f058a06f0798f141%2FMiddle%2520East%2520GraphGist.adoc) [Friends and Foes in the Middle East] (http://neo4j.com/graphgist/https%3A%2F%2Fgist.githubusercontent.com%2Frvanbruggen%2Fc82d0a68d32cf3067706%2Fraw%2Fe05fa4ff92c1822acac87593f058a06f0798f141%2FMiddle%2520East%2520GraphGist.adoc) by [@rvanbruggen](https://twitter.com/rvanbruggen)
+* ![](https://graphgist-status.herokuapp.com/?url=http://portal.graphgist.org/graph_gists/8a8d439d-9b22-48b8-a2c1-b602a2862f49) [Water Democracy, Liquid Democracy Graph](http://portal.graphgist.org/graph_gists/8a8d439d-9b22-48b8-a2c1-b602a2862f49) by [@emibloque](https://twitter.com/emibloque)
 
 #### Finance
 
