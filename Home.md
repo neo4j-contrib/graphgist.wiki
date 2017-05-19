@@ -276,3 +276,6 @@ Inspired by http://drunks-and-lampposts.com/2012/06/13/graphing-the-history-of-p
 
 ## "Tracking your home address with the help of your home devices" an application of Internet of Things
 * ![](https://gist.github.com/aaryaa/9734893798c79f2de70d) [track your home]by [@sujeetpandey1](https://twitter.com/sujeetpandey1?lang=en)
+
+## "Multidimensional Approach To Recommender Systems"
+* ![](https://gist.github.com/kaisesha/43f1aff36c06d490d515b780960de7b0) by (Kamal Murthy, ameyasoft@gmail.com)
